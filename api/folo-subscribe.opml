@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>每日新知 · AI 时代认知突破雷达 — Folo 订阅包</title>
+  </head>
+  <body>
+    <outline text="每日新知 · 8大频道" title="每日新知 · 8大频道">
+      <outline type="rss" text="每日新知 · AI 时代认知突破雷达（全频道汇总）" title="每日新知 · AI 时代认知突破雷达" xmlUrl="https://mjayce-6.github.io/daily-knowledge-test/api/feed.xml" htmlUrl="https://mjayce-6.github.io/daily-knowledge-test/board/" />
+      <outline type="rss" text="AI 前沿与大模型" title="AI 前沿与大模型" xmlUrl="https://mjayce-6.github.io/daily-knowledge-test/api/rss/ai-frontier.xml" htmlUrl="https://mjayce-6.github.io/daily-knowledge-test/board/" />
+      <outline type="rss" text="AI 视频/动漫与创作全流程" title="AI 视频/动漫与创作全流程" xmlUrl="https://mjayce-6.github.io/daily-knowledge-test/api/rss/kling-anime.xml" htmlUrl="https://mjayce-6.github.io/daily-knowledge-test/board/" />
+      <outline type="rss" text="项目拓展与新工具雷达" title="项目拓展与新工具雷达" xmlUrl="https://mjayce-6.github.io/daily-knowledge-test/api/rss/project-radar.xml" htmlUrl="https://mjayce-6.github.io/daily-knowledge-test/board/" />
+      <outline type="rss" text="每日中文维基通识" title="每日中文维基通识" xmlUrl="https://mjayce-6.github.io/daily-knowledge-test/api/rss/wikitok-zh.xml" htmlUrl="https://mjayce-6.github.io/daily-knowledge-test/board/" />
+      <outline type="rss" text="GitHub 爆火开源 &amp; HN 热议" title="GitHub 爆火开源 &amp; HN 热议" xmlUrl="https://mjayce-6.github.io/daily-knowledge-test/api/rss/github-hn.xml" htmlUrl="https://mjayce-6.github.io/daily-knowledge-test/board/" />
+      <outline type="rss" text="财经与行情洞察" title="财经与行情洞察" xmlUrl="https://mjayce-6.github.io/daily-knowledge-test/api/rss/finance-macro.xml" htmlUrl="https://mjayce-6.github.io/daily-knowledge-test/board/" />
+      <outline type="rss" text="AI 时代广覆盖新知" title="AI 时代广覆盖新知" xmlUrl="https://mjayce-6.github.io/daily-knowledge-test/api/rss/ai-era-broad.xml" htmlUrl="https://mjayce-6.github.io/daily-knowledge-test/board/" />
+      <outline type="rss" text="今日国内热榜精选" title="今日国内热榜精选" xmlUrl="https://mjayce-6.github.io/daily-knowledge-test/api/rss/cn-hot-trends.xml" htmlUrl="https://mjayce-6.github.io/daily-knowledge-test/board/" />
+    </outline>
+  </body>
+</opml>

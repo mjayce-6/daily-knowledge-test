@@ -1,0 +1,450 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>每日新知 · AI 时代认知突破雷达</title>
+    <link>https://mjayce-6.github.io/daily-knowledge-test/board/</link>
+    <description>不必亲自学会，只需知道：什么开源项目火、都是做什么的、做事的完整流程是什么</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Thu, 31 Dec 2026 08:00:00 +0800</lastBuildDate>
+    <item>
+      <title><![CDATA[浏览器里直接生图、生视频、生音乐：Diffusers.js 开源前端生成引擎]]></title>
+      <link>https://huggingface.co/blog/diffusersjs</link>
+      <guid isPermaLink="false">daily-hub-ai-frontier-https://huggingface.co/blog/diffusersjs-2026-12-31-1</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0800</pubDate>
+      <category>AI 前沿与大模型</category><category>端侧AI</category><category>浏览器生成</category><category>降本增效</category>
+      <description><![CDATA[<p><strong>[实时抓取]</strong> Hugging Face Blog</p><p>这跟你有什么关系？以后做网页工具、互动作品或原型演示，可能不用再租昂贵的云端显卡，用户打开浏览器就能本地跑生成式 AI。Diffusers.js（把原本跑在服务器上的扩散生成模型搬进前端的库）让图片、视频和音乐生成直接发生在本地设备里，兼顾隐私、零排队和更低成本。</p><hr/><h3>🔥 它是什么 / 为什么火</h3>
+<p>Diffusers.js 是面向浏览器的生成式 AI 工具库，核心是把原本依赖云端 GPU 的图像、视频和音乐生成能力，搬到用户自己的网页端本地运行。它之所以火，是因为把“算力上云”改成了“算力下沉”，既能减少服务器账单，也能让敏感素材不离开用户电脑。</p>
+<h3>🗺️ 做这件事的全局流程步骤</h3>
+<p>1. 明确要生成的媒体类型（图片、短视频或配乐）与画质/时长底线。</p>
+<p>2. 挑选能在浏览器端流畅加载的轻量模型与量化版本（把大模型压缩成更省内存的格式）。</p>
+<p>3. 设计前端交互与进度提示，让用户知道首次下载模型需要等待。</p>
+<p>4. 在真实设备（笔记本、手机浏览器）上测试发热、内存占用与降级方案。</p>
+<h3>🤖 你不用自己会：怎么指挥 AI 落地</h3>
+<p>你可以直接让 AI 助手帮你出方案和脚手架：先让它对比哪些模型适合浏览器端跑，再让它写一个带模型缓存和失败回退的网页 Demo，最后让它生成一份给测试人员的兼容性验收清单。</p>
+<h3>💡 认知突破点</h3>
+<p>AI 应用不一定非得是“重后端 + 贵显卡”；当端侧浏览器能承接生成任务时，产品形态会从按次付费的云服务，转向更像免费小工具的本地化体验。</p>
+<p>---</p>
+<p>*来源：Hugging Face Blog | 总结引擎：sub2api:gemini-4-helium* | [原文/仓库](https://huggingface.co/blog/diffusersjs)</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[一个补丁搞定全档位写代码 Agent：Qwen4 驾驭适配器来了]]></title>
+      <link>https://huggingface.co/blog/qwen4-harness-adapters</link>
+      <guid isPermaLink="false">daily-hub-ai-frontier-https://huggingface.co/blog/qwen4-harness-adapters-2026-12-31-2</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0800</pubDate>
+      <category>AI 前沿与大模型</category><category>编程Agent</category><category>模型微调</category><category>工程效率</category>
+      <description><![CDATA[<p><strong>[实时抓取]</strong> Hugging Face Blog</p><p>这跟你有什么关系？如果你用 AI 帮写程序或做自动化任务，最烦的是“简单任务太慢、复杂任务太笨”。Qwen4 harness adapters（一套针对智能体执行框架的微调补丁，也就是给模型加个可插拔的“工作习惯外挂”）试图用单个 LoRA 适配器（一种只改少量参数的轻量微调模块）兼顾不同推理强度的写代码表现。</p><hr/><h3>🔥 它是什么 / 为什么火</h3>
+<p>Qwen4 harness adapters 是为 Qwen4 搭配的单一 LoRA 适配器（轻量级微调补丁），目标是让写代码智能体在不同思考深度下都更稳、更省算力。它火的点在于“少折腾”：不用为每种任务或每个档位维护一堆模型权重，一个外挂就能改善执行手感。</p>
+<h3>🗺️ 做这件事的全局流程步骤</h3>
+<p>1. 界定智能体要处理的任务光谱（从改错别字到跨文件重构）。</p>
+<p>2. 选定基础模型与对应的执行框架（harness，负责给模型喂工具、收报错、循环试错的脚手架）。</p>
+<p>3. 挂载单一适配器并做分档压测，观察省了多少 Token 与返工次数。</p>
+<p>4. 建立回归题库，防止某一档变强却把另一档搞退化。</p>
+<h3>🤖 你不用自己会：怎么指挥 AI 落地</h3>
+<p>让 AI 帮你做选型对比表：列出“全量微调、多适配器切换、单适配器通吃”在维护成本和出错率上的差异，并让它起草一份给工程师的灰度上线与回滚标准。</p>
+<h3>💡 认知突破点</h3>
+<p>Agent 的上限不只取决于底座模型有多聪明，还取决于它和“工具脚手架”的磨合度；把配合习惯固化成可复用补丁，比每次靠提示词硬哄更可靠。</p>
+<p>---</p>
+<p>*来源：Hugging Face Blog | 总结引擎：sub2api:gemini-4-helium* | [原文/仓库](https://huggingface.co/blog/qwen4-harness-adapters)</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[你的 AI 助手真记住了吗？recall-eval 专门考智能体记性]]></title>
+      <link>https://huggingface.co/blog/recall-eval</link>
+      <guid isPermaLink="false">daily-hub-ai-frontier-https://huggingface.co/blog/recall-eval-2026-12-31-3</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0800</pubDate>
+      <category>AI 前沿与大模型</category><category>Agent记忆</category><category>AI评测</category><category>可靠性</category>
+      <description><![CDATA[<p><strong>[实时抓取]</strong> Hugging Face Blog</p><p>这跟你有什么关系？很多 AI 助手聊久了就“失忆”或张冠李戴，靠感觉很难判断到底哪版更靠谱。recall-eval（专门评估智能体记忆召回能力的评测工具）把“能不能把旧信息找出来、找得准不准”变成可量化的分数，帮你避开花里胡哨但记不住事的假聪明助手。</p><hr/><h3>🔥 它是什么 / 为什么火</h3>
+<p>recall-eval 是面向智能体记忆能力的评测方案，重点考察它在长对话、多轮任务或历史档案里能否准确检索出关键事实。它之所以受关注，是因为大家越来越发现：上下文窗口变大不等于“真记住”，缺一套硬核考卷就只能盲买。</p>
+<h3>🗺️ 做这件事的全局流程步骤</h3>
+<p>1. 梳理业务里最容易出错的记忆场景（偏好变更、时间线冲突、跨会话细节）。</p>
+<p>2. 构造带干扰项的测试集，模拟真实噪音与过期信息。</p>
+<p>3. 用统一指标跑分，区分“没存进去”“检索不到”和“搜出来了但编瞎话”。</p>
+<p>4. 针对短板调整记忆策略（如摘要压缩、分层索引或遗忘规则）。</p>
+<h3>🤖 你不用自己会：怎么指挥 AI 落地</h3>
+<p>把你的真实客服或工作流痛点丢给 AI，让它改写成 20 道“刁钻记性考题”，再让 AI 帮你制定验收门槛：低于什么召回率就不允许上线。</p>
+<h3>💡 认知突破点</h3>
+<p>记忆不是容量问题，而是检索与取舍问题；先学会给 AI 的记性打分，再谈让它 24 小时替你盯项目。</p>
+<p>---</p>
+<p>*来源：Hugging Face Blog | 总结引擎：sub2api:gemini-4-helium* | [原文/仓库](https://huggingface.co/blog/recall-eval)</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[零垃圾信息个人情报系统：从刷屏焦虑到每天 7:30 精选简报的四步搭建指南]]></title>
+      <link>https://mjayce-6.github.io/daily-knowledge-test/board/</link>
+      <guid isPermaLink="false">daily-hub-kling-anime-wf-07-2026-12-31-4</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0800</pubDate>
+      <category>AI 视频/动漫与创作全流程</category><category>个人情报系统</category><category>零垃圾信息</category><category>AI工作流</category>
+      <description><![CDATA[<p><strong>[流程知识图谱]</strong> AI 创作全局流程地图</p><p>这跟你每天刷手机的时间和注意力直接相关。与其每天人肉翻十几个 App 找灵感、却被热搜和标题党耗尽精力，不如搭一套个人情报雷达，让机器先帮你抓原材料、按胃口打分筛掉水货，每天早上 7:30 把真正有用的简报送到手边。你不需要自己写代码或调参数，只要看懂这套四步分工，以后就能直接把需求丢给 AI 帮你跑起来。</p><hr/><h3>🔥 它是什么 / 为什么火</h3>
+<p>「零垃圾信息」个人情报系统，本质上是一条自动化的认知流水线：先替你盯住全网信息源，再用大模型按你的兴趣做质检，最后定时推送成能快速消化的简报。它之所以火，是因为信息过载已经从“找不到”变成“筛不完”，大家越来越需要把注意力留给深度思考，而不是反复刷热榜。</p>
+<p>虽然你问的是 AI 视频、动漫和配音工具，但任何高质量创作的第一步都是“先有好选题和好素材”。在信息雷达这一侧，常见组合包括：</p>
+<p>* 抓取与聚合层（开源/工具向）：如 DailyHotApi（热榜接口，把各平台热门榜单统一抓出来）、RSSHub（订阅源转换器，把没有官方订阅的网页变成可自动抓取的流）。</p>
+<p>* 打分与画像层（开源/工作流向）：如 Horizon、ai-daily（结合兴趣画像做去重和打分，过滤掉重复水文）。</p>
+<p>* 阅读与展示层（网页/移动端）：如 DailyBrief、NewsNow（多列看板或简报网页，方便扫读）、WikiTok、factlyapp（类似刷卡片的移动端阅读体验）。</p>
+<p>* 触达与提醒层：飞书、Telegram、Bark、ntfy（消息推送通道，到点把摘要发到手机或聊天软件）。</p>
+<p>放到更广的 AI 创作版图里，商业与开源工具也遵循类似分工：视频生成负责出动态画面，动漫/角色工具负责统一画风和分镜，配音与语音工具负责旁白和情绪。你不需要背参数，只要记住每层只干一件事。</p>
+<h3>🗺️ 做这件事的全局流程步骤</h3>
+<p>1. 收集层（抓原材料）：用 RSS（信息订阅源）、热榜 API、GitHub Trending（开源项目趋势榜）和定时联网搜索把原始线索收进仓库，不急着看。</p>
+<p>2. 过滤层（按画像筛水货）：对照你的兴趣画像（你爱看什么、讨厌什么），让成本较低的大模型批量打分、合并重复话题，只保留高价值条目。</p>
+<p>3. 展示层（做可读视图）：把筛出来的条目整理成简报网页、多列看板、手机滑动卡片或静态 JSON API（一种方便程序读取的结构化数据清单），一眼就能抓重点。</p>
+<p>4. 触达层（定时送到眼前）：每天固定时间（比如 7:30）通过飞书、Telegram、Bark 或 ntfy 推送提醒，把“去刷 App”改成“打开晨报”。</p>
+<h3>🤖 你不用自己会：怎么指挥 AI 落地</h3>
+<p>你不用自己搭服务器或改配置，直接把目标、边界和验收标准打包丢给 AI，让它输出可执行的方案或脚本：</p>
+<p>* 定胃口与禁区：告诉 AI 你的职业、当前创作方向、最讨厌的三类内容（例如标题党、纯融资快讯、重复搬运）。</p>
+<p>* 定四层分工：要求 AI 用 DailyHotApi / RSSHub 做收集、用低成本模型按画像打分、产出网页简报或卡片视图、并在每天 7:30 推到你指定的渠道。</p>
+<p>* 拿现成参考做校准：把当天的真实样本丢给 AI 当标尺，比如让它对比医疗问诊提问类论文（*Beyond the Chief Complaint: Learning to Ask What Matters for Diagnosis*）和 3D 镜头焦距研究（*The Camera That Never Moved: How Wrong Focal Lengths Create False Motion in Feed-Forward 3D Models*），告诉它哪篇更值得进早报、为什么。</p>
+<p>* 先跑通最小闭环：让 AI 先给一版“只抓 3 个源 + 每天 1 条测试推送”的最小可行方案，确认噪音够低再扩充。</p>
+<h3>💡 认知突破点</h3>
+<p>最大的转变不是“换了更聪明的抓取器”，而是把信息消费拆成两件事：让机器替你做廉价的初筛，把昂贵的人类注意力留给终审和创作。只要每天 7:30 端上来的是一份克制、去重、带理由的认知食谱，你也就顺理成章拥有了稳定的视频、动漫或图文选题库。</p>
+<p>---</p>
+<p>*整理引擎：sub2api:gemini-4-helium*</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[AI 动漫与绘本角色不换脸指南：从定妆到连载的全局控图地图]]></title>
+      <link>https://mjayce-6.github.io/daily-knowledge-test/board/</link>
+      <guid isPermaLink="false">daily-hub-kling-anime-wf-08-2026-12-31-5</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0800</pubDate>
+      <category>AI 视频/动漫与创作全流程</category><category>AI绘本控图</category><category>角色一致性</category><category>工作流架构</category>
+      <description><![CDATA[<p><strong>[流程知识图谱]</strong> AI 创作全局流程地图</p><p>想用 AI 做绘本或动漫却总遇到主角每张图换脸？这跟你能不能做出完整故事直接相关。本文用大白话拆解开源与商用控图工具的分工、从零到成片的步骤，以及怎么把需求直接丢给 AI 干活，让你不用背参数也能稳住角色外观。</p><hr/><h3>🔥 它是什么 / 为什么火</h3>
+<p>AI 动漫与绘本控图，本质上是解决“同一个主角在连续画面里长一样”的问题。它之所以火，是因为创作者终于不用靠运气抽卡，而是能用分层方案把角色外观锁死。</p>
+<p>常见工具大致分两类，各自干不同的活：</p>
+<p>* 商用/闭源生图与控图平台：适合省心出图和快速对齐风格，主打多图参考与上下文编辑（如 Flux + Kontext 生态、主流商用绘画平台）。</p>
+<p>* 开源权重与插件体系：适合批量连载和深度定制，核心靠 IP-Adapter（把参考图的脸和气质当“视觉提示词”塞给模型，不用重新训练）、LoRA（用几十张同角色图练出的轻量“角色外挂包”，专门记长相）以及 ControlNet（像火柴人线稿或骨架一样卡死姿势和构图，不让画面乱跑）。</p>
+<p>* 配音与视频工具：负责最后阶段，把定好镜头的分镜变成会动、会说话的成片（商用视频模型与开源动态工作流、AI 配音/TTS 工具）。</p>
+<h3>🗺️ 做这件事的全局流程步骤</h3>
+<p>1. 定妆建档：先抽 1 张最满意的正面半身照，再让 AI 扩出正、侧、背三视图，相当于给主角拍“身份证照片”。</p>
+<p>2. 选控图阶梯：短篇或试水选参考图锁定（IP-Adapter / 多图参考）；长篇连载且预算充足再上 LoRA 角色微调。</p>
+<p>3. 卡动作与构图：用 ControlNet 固定人物姿势、镜头角度和画面布局，避免角色突然瞬移或扭曲。</p>
+<p>4. 统一转动态与配音：把 20 张分镜图送进视频工具加镜头运动，再叠加 AI 配音、字幕与音效合成成片。</p>
+<h3>🤖 你不用自己会：怎么指挥 AI 落地</h3>
+<p>你不需要自己调权重或写脚本，把任务拆成“交底—验收—返工”三句话丢给 AI 即可：</p>
+<p>* 定妆指令：给我写一份主角三视图定妆提示词，要求保留发型、发色、服饰徽章和五官比例，输出正、侧、背三联构图。</p>
+<p>* 分镜控图指令：基于这张定妆图，规划 20 张绘本分镜；每张都要写明景别、动作骨架描述，并标注该用“参考图锁定”还是“角色 LoRA”。</p>
+<p>* 成片衔接指令：把这批分镜按时间轴整理成视频运镜清单和配音台词表，优先保证台词口型与镜头节奏匹配，若某镜出现脸崩则单独标记重跑。</p>
+<h3>💡 认知突破点</h3>
+<p>别把控图当成玄学参数题，记住“提示词 → 参考图 → LoRA”三级阶梯：能用一张参考图搞定的 5 张绘本，绝不提前折腾训练 LoRA；只有当角色要反复跨集、跨场景出场时，才值得花成本做专属锁定。另外，先锁定二维镜头与动作再做视频动态，比直接让视频模型从零瞎猜省得多。</p>
+<p>---</p>
+<p>*整理引擎：sub2api:gemini-4-helium*</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[MCP 协议热门开源榜单盘点：像拼乐高一样搭效率工具]]></title>
+      <link>https://mjayce-6.github.io/daily-knowledge-test/board/</link>
+      <guid isPermaLink="false">daily-hub-project-radar-radar-07-2026-12-31-6</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0800</pubDate>
+      <category>项目拓展与新工具雷达</category><category>MCP生态</category><category>开源榜单</category><category>RPA拼装</category>
+      <description><![CDATA[<p><strong>[流程知识图谱]</strong> 本机方向拓展雷达</p><p>如果你平时还在为跨软件搬砖、写胶水代码发愁，这组 2026 年 MCP 开源榜单直接关系到你以后怎么搭自动化。它把浏览器、数据库、文档和工作流都变成可插拔的现成积木，你不需要从零写接口，直接让 AI 选轮子、连链路、跑流程即可。</p><hr/><h3>🔥 它是什么 / 为什么火</h3>
+<p>MCP（模型上下文协议，可以理解为 AI 界的 USB-C 通用插口）把原本零散的外部工具接入统一成了标准接口。2026 年热门开源项目已经从早期单点玩具，进化成覆盖浏览器、数据库、代码库和工作流的拼装版图：</p>
+<p>* 浏览器与网页动作：Playwright MCP（微软开源的浏览器自动化组件，靠页面结构树操作而不是盲点截图）和 Chrome DevTools MCP 稳居高下载量梯队，适合网页采集与交互验证。</p>
+<p>* 数据与知识库：MCP Toolbox for Databases（谷歌开源的数据库工具箱）负责安全查库；Context7 负责把最新文档喂给 AI，减少写错接口。</p>
+<p>* 协作与工作流编排：n8n-MCP 可让 AI 直接改建自动化流；Notion、GitHub 等官方或社区服务则打通文档与研发协作。对做 RPA（机器人流程自动化，用软件模拟人去点网页、填表、搬运数据）的人来说，能走接口或结构树的绝不硬扛像素点击，稳定性和维护成本都会降一截。</p>
+<h3>🗺️ 做这件事的全局流程步骤</h3>
+<p>1. 拆动作与定边界：先列出任务里哪些是网页/接口动作，哪些必须依赖本地桌面或 Windows UIA（微软系统的界面元素识别能力），把高风险写操作单独划出审批。</p>
+<p>2. 挑现成 MCP 轮子：按浏览器、数据库、文档、通知四类匹配现成开源服务，优先选权限可控、维护活跃的方案。</p>
+<p>3. 串起主链路：用 AI 客户端或编排器把“查数 -&gt; 加工 -&gt; 写文档/发通知”连成闭环，只在老旧客户端或双机位场景补一层 RPA 兜底。</p>
+<p>4. 做灰度与兜底：先用只读模式跑通校验，再加超时重试、日志留痕和人工确认。</p>
+<h3>🤖 你不用自己会：怎么指挥 AI 落地</h3>
+<p>* 让 AI 做选型清单：直接给它业务目标，让它对比浏览器、数据库、飞书/Notion 方向的现成 MCP 方案与权限风险，不要自己翻几百个仓库。</p>
+<p>* 让 AI 写配置与胶水层：把你的账号权限边界、脱敏规则和目标输出格式发给 AI，让它生成接入配置；遇到没有现成轮子的内网或 C#/.NET 桌面端，再让 AI 封装成最小可用工具。</p>
+<p>* 让 AI 写冒烟测试：要求它先用假数据或只读查询跑一遍全流程，核对字段映射后再放开写入。</p>
+<h3>💡 认知突破点</h3>
+<p>以前做自动化是“先写脚本再求稳”，现在更像是“先拼标准积木，只在断头路补 RPA”。MCP 并没有消灭桌面自动化，而是把护城河从写连接器转移到了权限治理、协议逆向/兜底判断和业务验收上。</p>
+<p>---</p>
+<p>*雷达整理引擎：sub2api:gemini-4-helium*</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[零服务器成本架构：用 Cloudflare 与 GitHub Pages 拼出几乎 0 月费的全栈小站]]></title>
+      <link>https://mjayce-6.github.io/daily-knowledge-test/board/</link>
+      <guid isPermaLink="false">daily-hub-project-radar-radar-08-2026-12-31-7</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0800</pubDate>
+      <category>项目拓展与新工具雷达</category><category>零成本架构</category><category>Cloudflare全家桶</category><category>全栈小工具</category>
+      <description><![CDATA[<p><strong>[流程知识图谱]</strong> 本机方向拓展雷达</p><p>这跟你有什么关系：如果你经常做效率小程序、个人小工具或对外接单页，最烦的不是写功能，而是每月还要为服务器交租金、盯宕机。这套组合拳把前端页面、后端接口、数据库和文件存储全拆成按量免费额度，让个人项目从上线第一天起就能把月成本压到接近 0，流量没起来之前几乎不用掏钱。</p><hr/><h3>🔥 它是什么 / 为什么火</h3>
+<p>这套架构的核心思路，是用 边缘计算（把代码直接跑在离用户最近的全球节点上，而不是守着一台固定机器）加 静态托管，替代传统的“买一台云服务器自己管”。它之所以在全栈和独立开发圈火起来，是因为过去做个带登录或表单的小工具，至少得租服务器、配域名、管数据库；现在把展示页丢到 GitHub Pages，接口交给 Cloudflare Workers，结构化数据存进 D1（Cloudflare 提供的轻量级关系型数据库，适合存用户、订单和配置），图片或附件放进 R2（按量存储大文件的对象存储，且查读流量免收常见跨境费），三者拼成一条几乎零底租的流水线。</p>
+<h3>🗺️ 做这件事的全局流程步骤</h3>
+<p>1. 定边界与形态：先分清哪些是纯展示与前端交互（Vue/React、PWA 或小程序 H5 壳），哪些必须走后端（鉴权、写库、调第三方接口）。</p>
+<p>2. 搭静态壳与发布流：用 GitHub Pages 承载前端构建产物，改代码推分支就自动上线，省去自己买 Nginx 和折腾证书。</p>
+<p>3. 建边缘接口层：用 Workers 写轻量 API，承接表单提交、状态查询和转发请求，冷启动快、不用操心扩缩容。</p>
+<p>4. 选存储与连权限：表单与业务记录进 D1，截图、模板包或导出文件进 R2，通过绑定变量把接口和存储串起来。</p>
+<p>5. 加防刷与灰度：补齐基础限流、CORS（浏览器跨域安全规则）和错误日志，再接自定义域名与小程序业务域名白名单。</p>
+<h3>🤖 你不用自己会：怎么指挥 AI 落地</h3>
+<p>你不需要背 CLI 参数或手写建表脚本，直接把 AI 当成架构执行器分三步下指令：</p>
+<p>* 先让 AI 出方案与契约：要求它按你的 Vue/React 或小程序请求格式，一次性列出 D1 表结构、R2 路径规范和接口字段，先审业务逻辑再写代码。</p>
+<p>* 让 AI 拼脚手架与工作流：让它生成前后端目录、本地联调配置和 GitHub Actions 自动发布脚本，明确要求“先跑通本地模拟库，再给上线命令”。</p>
+<p>* 让 AI 做验收与兜底：丢给它一份边界用例（重复提交、大图上传、接口报错），让它补齐参数校验和降级提示，最后只核对免费额度告警设置。</p>
+<h3>💡 认知突破点</h3>
+<p>真正省钱的不是“白嫖免费额度”，而是 把固定成本变成按需触发。对个人小工具和接单页来说，前期最大的浪费往往是服务器空转和运维时间；当你接受“冷启动、强一致事务和重度后台不适合硬塞进边缘全家桶”这个边界后，零成本架构就不再是抠门技巧，而是验证想法时最快的试错护栏。</p>
+<p>---</p>
+<p>*雷达整理引擎：sub2api:gemini-4-helium*</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[斯诺夸尔米之巅：离西雅图约1小时的滑雪度假区，四块雪区怎么选？]]></title>
+      <link>https://zh.wikipedia.org/wiki/%E6%96%AF%E8%AF%BA%E5%A4%B8%E5%B0%94%E7%B1%B3%E4%B9%8B%E5%B7%85</link>
+      <guid isPermaLink="false">daily-hub-wikitok-zh-wiki:斯诺夸尔米之巅-2026-12-31-8</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0800</pubDate>
+      <category>每日中文维基通识</category><category>维基百科</category><category>通识</category>
+      <description><![CDATA[<p><strong>[实时抓取]</strong> 中文维基百科</p><p>如果你在西雅图，周末想滑雪又不想开太久车，斯诺夸尔米之巅就是最近的大型滑雪度假区，车程约1小时。它由四块雪区拼成，从新手练习到进阶滑行都有得选。去之前先弄清四区差别、雪况和山路通行，别到了现场才临时挑，体验会差很多。</p><hr/><h3>🔥 它是什么 / 为什么火</h3>
+<p>斯诺夸尔米之巅在美国华盛顿州喀斯喀特山脉的斯诺夸尔米山口，是一个冬季度假区。它由四块原本独立经营的区域拼成：阿尔潘特（Alpental）、巅西（Summit West）、巅中（Summit Central）、巅东（Summit East）。这里能玩高山滑雪（从雪坡往下滑）、单板滑雪（踩一块板滑）、北欧式滑雪（越野滑雪，走平路和缓坡长距离）。它火的核心原因：离西雅图最近，车程约1小时；四块雪区像四个不同难度的“雪上乐园”，不同水平的人更容易各取所需。</p>
+<h3>🗺️ 做这件事的全局流程步骤</h3>
+<p>把“去滑一次雪”拆成几步：1）定日期，先看度假区是否开放、雪况如何；2）查天气和山路通行，冬季山口可能要求雪链（套在轮胎上的防滑链）；3）按水平选雪区，新手优先平缓区域，进阶再考虑更有挑战的区域；4）订票、租装备、必要时约课程；5）安排交通、停车和集合时间；6）到场取票、检查装备、看雪道图；7）按难度滑行并留体力；8）还装备、复盘。具体开放区域和难度以官网当天信息为准。</p>
+<h3>🤖 你不用自己会：怎么指挥 AI 落地</h3>
+<p>直接对AI说：“我X月X日从西雅图出发，X人，水平是新手/进阶，预算X，要不要租装备，帮我做一份斯诺夸尔米之巅一日滑雪行程，包含选哪个雪区、时间表、装备清单、雨雪备选方案</p>
+<p>---</p>
+<p>*整理引擎：deepseek:deepseek-flash | [维基原文](https://zh.wikipedia.org/wiki/%E6%96%AF%E8%AF%BA%E5%A4%B8%E5%B0%94%E7%B1%B3%E4%B9%8B%E5%B7%85)*</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[铁山港区是什么？广西北海的一个临海市辖区，别只当成港口名]]></title>
+      <link>https://zh.wikipedia.org/wiki/%E9%93%81%E5%B1%B1%E6%B8%AF%E5%8C%BA</link>
+      <guid isPermaLink="false">daily-hub-wikitok-zh-wiki:铁山港区-2026-12-31-9</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0800</pubDate>
+      <category>每日中文维基通识</category><category>广西地理</category><category>行政区划</category><category>北海</category>
+      <description><![CDATA[<p><strong>[实时抓取]</strong> 中文维基百科</p><p>如果你看北海地图、查港口物流或听南珠故事，就会碰到铁山港区。它不是村也不是港口本身，而是北海市下辖的市辖区：1994年从合浦县析出南康镇、营盘镇设立，面积394平方公里，境内有白龙珍珠城，和港口、临港产业、南珠文化都有关。</p><hr/><h3>🔥 它是什么 / 为什么火</h3>
+<p>铁山港区是广西壮族自治区北海市下辖的一个市辖区，1994年12月17日成立，由原合浦县的南康镇、营盘镇析置而来，总面积394平方公里，境内有白龙珍珠城等名胜古迹。</p>
+<p>它不算网红词，但很容易被查地图、做港口物流、讲南珠文化的人碰到。最值得先记住的一点：铁山港区是“行政区”，而“铁山港”还常被用来指港口或港湾，名字一样，说的不是同一件事。</p>
+<h3>🗺️ 做这件事的全局流程步骤</h3>
+<p>想读懂铁山港区，可以按这条线走：</p>
+<p>1. 先定位隶属关系：广西壮族自治区 → 北海市 → 铁山港区。</p>
+<p>2. 再看它从哪来：1994年12月17日成立，由合浦县南康镇、营盘镇析置。</p>
+<p>3. 再看范围大小：总面积394平方公里。原文没有列当前乡镇街道，别自己补，需查官方区划资料。</p>
+<p>4. 再看文化地标：白龙珍珠城，是理解当地南珠文化的一个入口。</p>
+<p>5. 最后看功能角色：它临海，和铁山港港口、临港产业这些话题相关；但要把“区”和“港”分开说。</p>
+<p>6. 做一次核对：涉及当前下辖乡镇/街道、政府驻地、人口等，优先查民政部门、广西和北海政府官网。</p>
+<h3>🤖 你不用自己会：怎么指挥 AI 落地</h3>
+<p>可以直接这样指挥 AI：</p>
+<p>• “请用小白语言解释铁山港区、铁山港、北海市、合浦县四者关系，列一条时间线。”</p>
+<p>• “请核对铁山港区当前下辖乡镇/街道、面积、政府驻地，并给官方来源链接；只采信民政部、广西政府、北海政府。”</p>
+<p>• “请把白龙珍珠城讲成3句话，并标明哪些是史实、哪些是传说。”</p>
+<p>• “请做一张北海市区到铁山港区的交通和港口产业认知图，区分事实与推测。”</p>
+<p>• “请检查我这段文字有没有把行政区、港口、海湾混为一谈。”</p>
+<h3>💡 认知突破点</h3>
+<p>• 同名不同物：铁山港区是行政区，铁山港常指港口/港湾，写文章前先分清。</p>
+<p>• 不是自古就有：它是1994年区划调整的产物，来自合浦县两个镇。</p>
+<p>• 面积不大但有辨识度：394平方公里不算大，但临海港口和南珠文化让它容易被记住。</p>
+<p>• 读行政区五件事：隶属、沿革、范围、地标、功能，按这个顺序就不容易乱。</p>
+<p>---</p>
+<p>*整理引擎：deepseek:deepseek-flash | [维基原文](https://zh.wikipedia.org/wiki/%E9%93%81%E5%B1%B1%E6%B8%AF%E5%8C%BA)*</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[cursor/plugins]]></title>
+      <link>https://github.com/cursor/plugins</link>
+      <guid isPermaLink="false">daily-hub-github-hn-https://github.com/cursor/plugins-2026-12-31-10</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0800</pubDate>
+      <category>GitHub 爆火开源 &amp; HN 热议</category><category>GitHub</category><category>开源</category><category>GitHub Trending</category>
+      <description><![CDATA[<p><strong>[实时抓取]</strong> GitHub Trending</p><p>TypeScript · ★ 32,440 · 🍴 3,428 · 📈 2,631 stars today · Cursor plugin specification and official plugins</p><hr/><h2>cursor/plugins</h2>
+<blockquote>t; 数据来源：GitHub Trending（DailyBrief 原生实时抓取）</blockquote>
+<p>关键指标：TypeScript · ★ 32,440 · 🍴 3,428 · 📈 2,631 stars today</p>
+<h3>🔥 原始摘要</h3>
+<p>Cursor plugin specification and official plugins</p>
+<h3>🤖 接上 DeepSeek / sub2api 后这里会自动生成</h3>
+<p>• 它是什么 / 为什么突然火</p>
+<p>• 做这件事的全局流程步骤</p>
+<p>• 不用自己学：怎么一句话指挥 AI 帮你落地</p>
+<p>• 认知突破点</p>
+<p>[打开原文 / 仓库 ↗](https://github.com/cursor/plugins)</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[0x0funky/agent-sprite-forge]]></title>
+      <link>https://github.com/0x0funky/agent-sprite-forge</link>
+      <guid isPermaLink="false">daily-hub-github-hn-https://github.com/0x0funky/agent-sprite-forge-2026-12-31-11</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0800</pubDate>
+      <category>GitHub 爆火开源 &amp; HN 热议</category><category>GitHub</category><category>开源</category><category>GitHub Trending</category>
+      <description><![CDATA[<p><strong>[实时抓取]</strong> GitHub Trending</p><p>Python · ★ 14,654 · 🍴 1,181 · 📈 2,252 stars today · Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</p><hr/><h2>0x0funky/agent-sprite-forge</h2>
+<blockquote>t; 数据来源：GitHub Trending（DailyBrief 原生实时抓取）</blockquote>
+<p>关键指标：Python · ★ 14,654 · 🍴 1,181 · 📈 2,252 stars today</p>
+<h3>🔥 原始摘要</h3>
+<p>Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</p>
+<h3>🤖 接上 DeepSeek / sub2api 后这里会自动生成</h3>
+<p>• 它是什么 / 为什么突然火</p>
+<p>• 做这件事的全局流程步骤</p>
+<p>• 不用自己学：怎么一句话指挥 AI 帮你落地</p>
+<p>• 认知突破点</p>
+<p>[打开原文 / 仓库 ↗](https://github.com/0x0funky/agent-sprite-forge)</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[mattpocock/skills]]></title>
+      <link>https://github.com/mattpocock/skills</link>
+      <guid isPermaLink="false">daily-hub-github-hn-https://github.com/mattpocock/skills-2026-12-31-12</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0800</pubDate>
+      <category>GitHub 爆火开源 &amp; HN 热议</category><category>GitHub</category><category>开源</category><category>GitHub Trending</category>
+      <description><![CDATA[<p><strong>[实时抓取]</strong> GitHub Trending</p><p>Shell · ★ 362,209 · 🍴 30,631 · 📈 1,703 stars today · Skills for Real Engineers. Straight from my .agents directory.</p><hr/><h2>mattpocock/skills</h2>
+<blockquote>t; 数据来源：GitHub Trending（DailyBrief 原生实时抓取）</blockquote>
+<p>关键指标：Shell · ★ 362,209 · 🍴 30,631 · 📈 1,703 stars today</p>
+<h3>🔥 原始摘要</h3>
+<p>Skills for Real Engineers. Straight from my .agents directory.</p>
+<h3>🤖 接上 DeepSeek / sub2api 后这里会自动生成</h3>
+<p>• 它是什么 / 为什么突然火</p>
+<p>• 做这件事的全局流程步骤</p>
+<p>• 不用自己学：怎么一句话指挥 AI 帮你落地</p>
+<p>• 认知突破点</p>
+<p>[打开原文 / 仓库 ↗](https://github.com/mattpocock/skills)</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[OpenBMB/VoxCPM]]></title>
+      <link>https://github.com/OpenBMB/VoxCPM</link>
+      <guid isPermaLink="false">daily-hub-github-hn-https://github.com/OpenBMB/VoxCPM-2026-12-31-13</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0800</pubDate>
+      <category>GitHub 爆火开源 &amp; HN 热议</category><category>GitHub</category><category>开源</category><category>GitHub Trending</category>
+      <description><![CDATA[<p><strong>[实时抓取]</strong> GitHub Trending</p><p>Python · ★ 46,593 · 🍴 5,279 · 📈 487 stars today · VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning</p><hr/><h2>OpenBMB/VoxCPM</h2>
+<blockquote>t; 数据来源：GitHub Trending（DailyBrief 原生实时抓取）</blockquote>
+<p>关键指标：Python · ★ 46,593 · 🍴 5,279 · 📈 487 stars today</p>
+<h3>🔥 原始摘要</h3>
+<p>VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning</p>
+<h3>🤖 接上 DeepSeek / sub2api 后这里会自动生成</h3>
+<p>• 它是什么 / 为什么突然火</p>
+<p>• 做这件事的全局流程步骤</p>
+<p>• 不用自己学：怎么一句话指挥 AI 帮你落地</p>
+<p>• 认知突破点</p>
+<p>[打开原文 / 仓库 ↗](https://github.com/OpenBMB/VoxCPM)</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Boss of Gucci owner apologises after saying they 'milk' big spenders like cows]]></title>
+      <link>https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">daily-hub-finance-macro-https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&amp;at_campaign=rss-2026-12-31-14</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0800</pubDate>
+      <category>财经与行情洞察</category><category>财经</category><category>宏观</category><category>BBC Business</category>
+      <description><![CDATA[<p><strong>[实时抓取]</strong> BBC Business</p><p>Kering told media outlets the comments &quot;do not reflect the substance or spirit of the discussion&quot;.</p><hr/><h2>Boss of Gucci owner apologises after saying they &#x27;milk&#x27; big spenders like cows</h2>
+<blockquote>t; 数据来源：BBC Business（DailyBrief 原生实时抓取）</blockquote>
+<h3>🔥 原始摘要</h3>
+<p>Kering told media outlets the comments &quot;do not reflect the substance or spirit of the discussion&quot;.</p>
+<h3>🤖 接上 DeepSeek / sub2api 后这里会自动生成</h3>
+<p>• 它是什么 / 为什么突然火</p>
+<p>• 做这件事的全局流程步骤</p>
+<p>• 不用自己学：怎么一句话指挥 AI 帮你落地</p>
+<p>• 认知突破点</p>
+<p>[打开原文 / 仓库 ↗](https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&amp;at_campaign=rss)</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio]]></title>
+      <link>https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">daily-hub-finance-macro-https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&amp;at_campaign=rss-2026-12-31-15</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0800</pubDate>
+      <category>财经与行情洞察</category><category>财经</category><category>宏观</category><category>BBC Business</category>
+      <description><![CDATA[<p><strong>[实时抓取]</strong> BBC Business</p><p>Alexandr Wang apologised for his language and said his comments had been taken &quot;out of context&quot;.</p><hr/><h2>Meta AI boss apologises for using slur and calling humans &#x27;stupid&#x27; in leaked audio</h2>
+<blockquote>t; 数据来源：BBC Business（DailyBrief 原生实时抓取）</blockquote>
+<h3>🔥 原始摘要</h3>
+<p>Alexandr Wang apologised for his language and said his comments had been taken &quot;out of context&quot;.</p>
+<h3>🤖 接上 DeepSeek / sub2api 后这里会自动生成</h3>
+<p>• 它是什么 / 为什么突然火</p>
+<p>• 做这件事的全局流程步骤</p>
+<p>• 不用自己学：怎么一句话指挥 AI 帮你落地</p>
+<p>• 认知突破点</p>
+<p>[打开原文 / 仓库 ↗](https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&amp;at_campaign=rss)</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[提示词缓存：把长文档放到提示词前面，就行？账单能降八成]]></title>
+      <link>https://mjayce-6.github.io/daily-knowledge-test/board/</link>
+      <guid isPermaLink="false">daily-hub-ai-era-broad-atlas-05-2026-12-31-16</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0800</pubDate>
+      <category>AI 时代广覆盖新知</category><category>缓存</category><category>成本优化</category><category>API</category>
+      <description><![CDATA[<p><strong>[流程知识图谱]</strong> AI 时代新知图谱</p><p>你每天往 AI 里贴同一份 5 万字文档，账单可能一大半都在重复算同一段内容。提示词缓存就是让模型把“算过的前半段”存起来，下次直接跳过；读取缓存通常只收原价的一折，长文档助手省八成很常见。这跟你的关系是：用 AI 做知识库问答或代码助手时，只要把“内容始终不变的部分放前面、每次会变的部分放后面”，不用换模型也能明显省钱。</p><hr/><h3>🔥 它是什么 / 为什么火</h3>
+<p>一句话：同一段内容，模型只算一次，后面直接复用之前算好的结果。</p>
+<p>大模型处理你的提示词时，并不是像人那样“读”一遍，它要把每一段文字经过神经网络层层计算，才能变成脑子里的中间结果。业内把这份中间结果叫 KV Cache（键值缓存），你可以理解成“读完这段话后留下的笔记”。这份笔记只取决于输入的前半段；只要前半段一模一样，笔记就一模一样，完全没必要重算。</p>
+<p>提示词缓存（Prompt Caching）就是把这份笔记存起来。下次你发同样的开头，模型直接翻笔记，跳过重算，只算后面新增的部分。价格上，读取缓存通常收原价的十分之一（Anthropic），或者打五折（OpenAI 自动缓存）；写入缓存可能贵一点（Anthropic 多收 25%，相当于“存笔记”的手续费）。</p>
+<p>现在之所以热：一是长上下文模型（几十万 token，一本书的量）成了标配；二是 RAG（检索增强生成，先查资料再让模型回答）和代码助手这两个主流用法，天生就是“同一份大背景 + 每次一个小问题”的形态——正好命中缓存。</p>
+<h3>🗺️ 做这件事的全局流程步骤</h3>
+<p>核心规律只有一条：缓存是“前缀匹配”，从第一个字开始逐字比较，比到某个断点为止；只要有一个字符不一样，从这个位置往后的缓存全部作废。</p>
+<p>所以流程其实都围绕着“怎么让前缀稳定”展开：</p>
+<p>1. 盘点内容：把提示词里的东西分成两类——“固定不变”的（系统人设、长文档、代码库、few-shot 示例、工具定义）和“每次变化”的（用户当前的问题、时间戳、每次检索回来的结果）。</p>
+<p>2. 重排顺序：固定内容全部搬到最前面，变化内容全部挪到最后。这一步不花一分钱，收益最大。</p>
+<p>3. 打缓存标记：支持显式缓存的厂商（Anthropic / Gemini）要在请求里加 `cache_control` 标记，等于告诉模型“从这里断开，存一份”。OpenAI 不用标，前缀超过 1024 token 会自动缓存。</p>
+<p>4. </p>
+<p>---</p>
+<p>*知识图谱引擎：deepseek:deepseek-flash*</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[投机解码：小模型先猜，大模型后审，吐字快一倍还不丢质量]]></title>
+      <link>https://mjayce-6.github.io/daily-knowledge-test/board/</link>
+      <guid isPermaLink="false">daily-hub-ai-era-broad-atlas-06-2026-12-31-17</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0800</pubDate>
+      <category>AI 时代广覆盖新知</category><category>投机解码</category><category>推理加速</category><category>大模型原理</category>
+      <description><![CDATA[<p><strong>[流程知识图谱]</strong> AI 时代新知图谱</p><p>你问 AI 问题时它一个字一个字往外蹦，慢得让人着急，原因是大模型每吐一个字都要把全部参数搬一遍，算力都花在搬数据上了。投机解码的巧思是：先让一个便宜的小模型一口气猜几个字，再让大模型一次性给这批猜测打分，猜对的全收，猜错的从第一个错的地方改掉重来。因为最后拍板的还是大模型，所以输出质量不丢，速度却能翻倍。这跟你的关系就是：以后听到“本地模型慢”“API 响应慢”，先别急着换硬件，可能只是没开这个模式。</p><hr/><h3>🔥 它是什么 / 为什么火</h3>
+<p>大模型“吐字”是这样一个过程：每生成一个字，都要把整个模型的参数从头到尾读一遍。模型本身很大，读一遍很费劲，但读完只产出一个字，大部分算力其实花在“搬数据”而不是“算东西”上。这就是为什么你问一句话，它要停顿好几秒才蹦出第一个字。</p>
+<p>投机解码（Speculative Decoding，也叫“投机采样”）的思路很朴素：让一个又小又快的模型先“抢答”几个字，再让大模型一次性检查这批答案。像老师批改选择题：小模型把五道题都填了，大模型扫一眼就知道哪几道对、哪道错，对的全收，错的那道后面重来。</p>
+<p>为什么火？两个原因。第一，结果不缩水——最后拍板的仍是大模型，小模型猜错了大不了白猜，不会把错误答案混进去。第二，加速幅度实在——在代码补全、长文续写这类场景里，吐字速度常见翻倍，甚至更多，而且不需要换显卡、不需要改模型权重。</p>
+<h3>🗺️ 做这件事的全局流程步骤</h3>
+<p>做这件事就是搭一条“小模型猜 → 大模型审”的流水线，全局分三层：</p>
+<p>1. 准备层：选配角、定节奏</p>
+<p>• 选一个便宜的小模型当“草稿员”，通常是同一个家族的小号版本，词表要一致。</p>
+<p>• 定“一次猜几个”——草稿长度。猜得太短没收益，猜得太长容易错太多白费力气。</p>
+<p>• 定“并行验证”的做法：把几个草稿字打包成一次前向，让大模型一口气给出每个位置的判断。</p>
+<p>2. 运行层：猜、审、截、续</p>
+<p>• 小模型一口气生成 N 个候选字。</p>
+<p>• 大模型对这 N 个字做一次并行验证，给出“接受还是拒绝”的判定。</p>
+<p>• 找到从头开始连续被接受的最长前缀，全部收下；遇到第一个拒绝位置，就从那里重新采样纠正。</p>
+<p>• 一轮验证可能白赚好几个字，也可能只赚一个，循环往复。</p>
+<p>3. 维护层：调参、看数据</p>
+<p>• 记录“接受率”：接受的字数占总猜测字数的比例，低了就调短草稿长度或换更合适的小模型。</p>
+<p>• 针对不同任务调整策略：代码、翻译这类“套路多”的任务接受率高，开放创意写作接受率低一些。</p>
+<p>• 监控吞吐和延迟，确认确实变快而不是白折腾。</p>
+<h3>🤖 你不用自己会：怎么指挥 AI 落地</h3>
+<p>你不用懂并行验证的数学，只要把这几句问清楚，让 AI 帮你做决策：</p>
+<p>• “我现在的模型输出慢，帮我判断瓶颈是算力不够还是带宽瓶颈，能不能用投机解码缓解。”</p>
+<p>• “给我两个可落地选项：小模型选哪个、草稿长度设多少、预期加速多少、质量风险是什么。”</p>
+<p>• “我用的是 XX 框架（vLLM / llama.cpp / TensorRT-LLM），帮我查一下它的投机解码开关在哪、怎么开、配置项叫什么。”</p>
+<p>• “给我一个最小验证方案：先在一个具体任务上试，记录接受率和实际速度，再决定要不要全量上。”</p>
+<p>• “如果接受率很低，我该先调草稿长度还是换小模型？给我一个排查顺序。”</p>
+<p>照着这几步问，你负责提需求，AI 负责把参数和配置翻译成能跑的东西。</p>
+<h3>💡 认知突破点</h3>
+<p>1. 慢的根源常常不是“算不过来”，而是“搬不过来”。理解这一点，你就知道为什么不用换硬件也能提速，投机解码正是利用了“大模型的一次前向能同时验证多个字”这个结构性便宜。</p>
+<p>2. 把“生成”和“验证”拆开，是这次提速的核心杠杆。生成一个字很贵，验证一个字很便宜；让小模型干贵的生成，让大模型干便宜的验证，分工一换，账就变了。</p>
+<p>3. “猜错不丢质量”是关键安全感。很多人听到“小模型参与”就担心变笨，实际大模型握着最终决定权，小模型只是提供候选而不是拍板，错了只是白猜一轮，不会污染结果。</p>
+<p>4. 不是所有场景都赚。草稿猜得准才赚，猜不准就可能白跑。判断标准就一条：你的任务有没有规律可循。</p>
+<p>---</p>
+<p>*知识图谱引擎：deepseek:deepseek-flash*</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[AI 写量化回测漏了一行代码，把全年亏两成算成了赚三成]]></title>
+      <link>https://www.v2ex.com/t/1265667</link>
+      <guid isPermaLink="false">daily-hub-cn-hot-trends-hot:V2EX:https://www.v2ex.com/t/1265667-2026-12-31-18</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0800</pubDate>
+      <category>今日国内热榜精选</category><category>V2EX</category><category>AI编程</category><category>量化回测</category>
+      <description><![CDATA[<p><strong>[实时抓取]</strong> V2EX · DailyHotApi</p><p>如果你让 AI 帮你写炒股或炒币的回测程序，这条很值得看：帖主发现代码少了一行「错开一天」的处理（shift(1)，意思是用昨天的数据算今天的收益），于是真实一年亏 19.8% 的策略，被算成了赚 31.5%。问题不在 AI 笨，而是回测这类「差一点就全错」的活，关键假设必须自己复核，否则虚假的盈利会让人拿真钱去亏。</p><hr/><h3>🔥 它是什么 / 为什么火</h3>
+<p>一位开发者让 AI 帮忙写加密货币回测代码，结果发现只要少一行 shift(1)（把数据往后错一天，避免用「未来信息」算今天的收益），策略成绩就从真实的一年亏 19.8% 翻转成账面赚 31.5%。帖子上榜，是因为它精准击中了现在最普遍的焦虑：AI 写代码越来越顺，但你根本不知道它悄悄改了哪个前提。</p>
+<h3>🗺️ 做这件事的全局流程步骤</h3>
+<p>1. 明确策略规则：用什么指标、什么条件买、什么条件卖，先落成文字；</p>
+<p>2. 让 AI 生成回测框架，但要求它逐行注释「每根 K 线用到哪一天的数据」；</p>
+<p>3. 自己检查是否出现「今天知道明天」的时间穿越，重点是价格对齐、指标计算延迟；</p>
+<p>4. 用一段极小、结果你心算得出的样本数据跑一遍，看输出对不对；</p>
+<p>5. 再跑真实数据，并对比「不许做空、扣手续费、扣滑点」的悲观版本。</p>
+<h3>🤖 你不用自己会：怎么指挥 AI 落地</h3>
+<p>直接对 AI 说：「请先复述我的策略规则，再写代码，并在每个用到历史价格的地方标注它取的是第几天数据；如果有任何地方可能用到未来信息，请单独列出来让我确认。」跑完后追加一句：「请用 10 天的假数据手工模拟一遍，把每天的买卖决策打印出来，我要核对。」再让它自查：「把手续费设为千分之一、滑点设为 0.2%，结果还是正的吗？」</p>
+<h3>💡 认知突破点</h3>
+<p>AI 不会算错，它只会「按你没想到的方式理解」。回测的胜负往往不在策略多聪明，而在一行对齐代码。凡是要用真钱验证的东西，AI 只能当助手，不能当裁判——你至少得验一件小事：这个结果，用最笨的手算也能复现吗？</p>
+<p>---</p>
+<p>*来源：V2EX（V2EX） | 引擎：deepseek:deepseek-flash* | [原文链接](https://www.v2ex.com/t/1265667)</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Python 3.15 正式发布，官方又塞进了一批新东西]]></title>
+      <link>https://www.v2ex.com/t/1248327</link>
+      <guid isPermaLink="false">daily-hub-cn-hot-trends-hot:V2EX:https://www.v2ex.com/t/1248327-2026-12-31-19</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0800</pubDate>
+      <category>今日国内热榜精选</category><category>V2EX</category><category>Python</category><category>版本发布</category>
+      <description><![CDATA[<p><strong>[实时抓取]</strong> V2EX · DailyHotApi</p><p>如果你日常用的脚本、小工具、数据分析项目跑在 Python 上，这条跟你有关：3.15 正式版来了，官方这次带来了不少新特性。实际影响是接下来几个月常用第三方库会陆续跟进适配，升级时可能遇到零星报错。评论区是老手交流「哪些改动真香、哪些要小心」的地方，动手升级前先扫一眼能省不少时间。</p><hr/><h3>🔥 它是什么 / 为什么火</h3>
+<p>Python 3.15 正式版发布，按惯例带了一批语言层面和标准库的新改动。上榜原因是它同时是技术圈的大事件和普通使用者的提醒：Python 是数据、自动化、AI 脚本的默认语言，一个版本升级会牵动大量工具链。讨论区的价值在于把官方公告翻译成「升级会不会出事」的实战经验。</p>
+<h3>🗺️ 做这件事的全局流程步骤</h3>
+<p>1. 先别动生产环境，在本地或容器里单独装一个 3.15 环境；</p>
+<p>2. 把你最常用的项目在其中跑测试，记录哪些报错；</p>
+<p>3. 查关键依赖库（做网页、做数据处理、做机器学习的那些）是否已声明支持 3.15；</p>
+<p>4. 看官方「新特性」和「移除/弃用」两页，重点看被删掉的老接口；</p>
+<p>5. 确认无误后，再按项目逐个升级，别一次性全换。</p>
+<h3>🤖 你不用自己会：怎么指挥 AI 落地</h3>
+<p>把 AI 当成迁移顾问：「我的项目用 Python 3.11，依赖这些库（贴清单），请告诉我升级到 3.15 有哪些已知不兼容点，按风险高低排序。」升级报错时，直接把完整报错原文贴给它，要求给出「最小改动方案」。最后让它生成一份检查清单，包含回滚步骤。</p>
+<h3>💡 认知突破点</h3>
+<p>版本升级从来不是「新东西好不好用」的问题，而是「我的依赖链能不能跟上」。真正的高手不看新特性宣传，先看弃用清单——被删掉的东西才会让项目崩。</p>
+<p>---</p>
+<p>*来源：V2EX（V2EX） | 引擎：deepseek:deepseek-flash* | [原文链接](https://www.v2ex.com/t/1248327)</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[开源作者在讨论：要不要在协议里加一条「禁止 AI 使用」]]></title>
+      <link>https://www.v2ex.com/t/1268877</link>
+      <guid isPermaLink="false">daily-hub-cn-hot-trends-hot:V2EX:https://www.v2ex.com/t/1268877-2026-12-31-20</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0800</pubDate>
+      <category>今日国内热榜精选</category><category>V2EX</category>
+      <description><![CDATA[<p><strong>[实时抓取]</strong> V2EX · DailyHotApi</p><p>越来越多开源作者发现，自己免费放出的代码被 AI 拿去训练、再吐出来卖钱，于是有人提议在原有宽松的 MIT 协议上再加一条「不许 Claude 等 AI 使用」（也就是给代码使用范围加限制）。这跟你也有关系：你以后下载的开源工具可能突然多出这类条款，公司项目里用开源代码时得重新核对一遍，别踩授权风险。</p><hr/><h3>🔥 它是什么 / 为什么火</h3>
+<p>有人在社区提议把开源协议改成「MIT + 禁止 Claude 等 AI 使用」。MIT 是那种「随便用、保留署名就行」的宽松授权，现在作者想追加一条限制，防止自己的代码被拿去训练模型或由 AI 直接生成商业产品。帖子火，是因为它触到了开源二十年没遇到的新问题：使用者可能是人，也可能是一个模型。</p>
+<h3>🗺️ 做这件事的全局流程步骤</h3>
+<p>1. 先搞清自己的诉求：是不许训练、不许商业用，还是只要求标注来源；</p>
+<p>2. 查清现有协议能管到哪一步，哪些条款实际上无法执行；</p>
+<p>3. 看社区已有方案（如各类「防 AI 训练」许可条款）的争议与副作用；</p>
+<p>4. 评估代价：限制越多，用的人越少，也可能不再算严格意义上的开源；</p>
+<p>5. 折中路子常见做法是「开源版 + 商业/训练授权版」双轨并行。</p>
+<p>---</p>
+<p>*来源：V2EX（V2EX） | 引擎：deepseek:deepseek-flash* | [原文链接](https://www.v2ex.com/t/1268877)</p>]]></description>
+    </item>
+  </channel>
+</rss>

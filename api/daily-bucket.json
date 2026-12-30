@@ -1,0 +1,313 @@
+{
+  "date": "2026-12-31",
+  "facts": [
+    {
+      "id": 2026123101,
+      "title": "浏览器里直接生图、生视频、生音乐：Diffusers.js 开源前端生成引擎",
+      "content": "这跟你有什么关系？以后做网页工具、互动作品或原型演示，可能不用再租昂贵的云端显卡，用户打开浏览器就能本地跑生成式 AI。Diffusers.js（把原本跑在服务器上的扩散生成模型搬进前端的库）让图片、视频和音乐生成直接发生在本地设备里，兼顾隐私、零排队和更低成本。",
+      "source": "https://huggingface.co/blog/diffusersjs",
+      "language_code": "zh",
+      "interest_id": 1,
+      "historical_date": "2026-12-31",
+      "fact_region": "AI 前沿与大模型",
+      "related_topics": [
+        "端侧AI",
+        "浏览器生成",
+        "降本增效",
+        "开源工具"
+      ]
+    },
+    {
+      "id": 2026123102,
+      "title": "一个补丁搞定全档位写代码 Agent：Qwen4 驾驭适配器来了",
+      "content": "这跟你有什么关系？如果你用 AI 帮写程序或做自动化任务，最烦的是“简单任务太慢、复杂任务太笨”。Qwen4 harness adapters（一套针对智能体执行框架的微调补丁，也就是给模型加个可插拔的“工作习惯外挂”）试图用单个 LoRA 适配器（一种只改少量参数的轻量微调模块）兼顾不同推理强度的写代码表现。",
+      "source": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "language_code": "zh",
+      "interest_id": 1,
+      "historical_date": "2026-12-31",
+      "fact_region": "AI 前沿与大模型",
+      "related_topics": [
+        "编程Agent",
+        "模型微调",
+        "工程效率",
+        "Qwen4"
+      ]
+    },
+    {
+      "id": 2026123103,
+      "title": "你的 AI 助手真记住了吗？recall-eval 专门考智能体记性",
+      "content": "这跟你有什么关系？很多 AI 助手聊久了就“失忆”或张冠李戴，靠感觉很难判断到底哪版更靠谱。recall-eval（专门评估智能体记忆召回能力的评测工具）把“能不能把旧信息找出来、找得准不准”变成可量化的分数，帮你避开花里胡哨但记不住事的假聪明助手。",
+      "source": "https://huggingface.co/blog/recall-eval",
+      "language_code": "zh",
+      "interest_id": 1,
+      "historical_date": "2026-12-31",
+      "fact_region": "AI 前沿与大模型",
+      "related_topics": [
+        "Agent记忆",
+        "AI评测",
+        "可靠性",
+        "产品选型"
+      ]
+    },
+    {
+      "id": 2026123104,
+      "title": "零垃圾信息个人情报系统：从刷屏焦虑到每天 7:30 精选简报的四步搭建指南",
+      "content": "这跟你每天刷手机的时间和注意力直接相关。与其每天人肉翻十几个 App 找灵感、却被热搜和标题党耗尽精力，不如搭一套个人情报雷达，让机器先帮你抓原材料、按胃口打分筛掉水货，每天早上 7:30 把真正有用的简报送到手边。你不需要自己写代码或调参数，只要看懂这套四步分工，以后就能直接把需求丢给 AI 帮你跑起来。",
+      "source": "AI 创作全局流程地图",
+      "language_code": "zh",
+      "interest_id": 2,
+      "historical_date": "2026-12-31",
+      "fact_region": "AI 视频/动漫与创作全流程",
+      "related_topics": [
+        "个人情报系统",
+        "零垃圾信息",
+        "AI工作流",
+        "信息雷达"
+      ]
+    },
+    {
+      "id": 2026123105,
+      "title": "AI 动漫与绘本角色不换脸指南：从定妆到连载的全局控图地图",
+      "content": "想用 AI 做绘本或动漫却总遇到主角每张图换脸？这跟你能不能做出完整故事直接相关。本文用大白话拆解开源与商用控图工具的分工、从零到成片的步骤，以及怎么把需求直接丢给 AI 干活，让你不用背参数也能稳住角色外观。",
+      "source": "AI 创作全局流程地图",
+      "language_code": "zh",
+      "interest_id": 2,
+      "historical_date": "2026-12-31",
+      "fact_region": "AI 视频/动漫与创作全流程",
+      "related_topics": [
+        "AI绘本控图",
+        "角色一致性",
+        "工作流架构",
+        "零基础指挥"
+      ]
+    },
+    {
+      "id": 2026123106,
+      "title": "MCP 协议热门开源榜单盘点：像拼乐高一样搭效率工具",
+      "content": "如果你平时还在为跨软件搬砖、写胶水代码发愁，这组 2026 年 MCP 开源榜单直接关系到你以后怎么搭自动化。它把浏览器、数据库、文档和工作流都变成可插拔的现成积木，你不需要从零写接口，直接让 AI 选轮子、连链路、跑流程即可。",
+      "source": "本机方向拓展雷达",
+      "language_code": "zh",
+      "interest_id": 3,
+      "historical_date": "2026-12-31",
+      "fact_region": "项目拓展与新工具雷达",
+      "related_topics": [
+        "MCP生态",
+        "开源榜单",
+        "RPA拼装",
+        "效率工具"
+      ]
+    },
+    {
+      "id": 2026123107,
+      "title": "零服务器成本架构：用 Cloudflare 与 GitHub Pages 拼出几乎 0 月费的全栈小站",
+      "content": "这跟你有什么关系：如果你经常做效率小程序、个人小工具或对外接单页，最烦的不是写功能，而是每月还要为服务器交租金、盯宕机。这套组合拳把前端页面、后端接口、数据库和文件存储全拆成按量免费额度，让个人项目从上线第一天起就能把月成本压到接近 0，流量没起来之前几乎不用掏钱。",
+      "source": "本机方向拓展雷达",
+      "language_code": "zh",
+      "interest_id": 3,
+      "historical_date": "2026-12-31",
+      "fact_region": "项目拓展与新工具雷达",
+      "related_topics": [
+        "零成本架构",
+        "Cloudflare全家桶",
+        "全栈小工具",
+        "AI拼装落地"
+      ]
+    },
+    {
+      "id": 2026123108,
+      "title": "斯诺夸尔米之巅：离西雅图约1小时的滑雪度假区，四块雪区怎么选？",
+      "content": "如果你在西雅图，周末想滑雪又不想开太久车，斯诺夸尔米之巅就是最近的大型滑雪度假区，车程约1小时。它由四块雪区拼成，从新手练习到进阶滑行都有得选。去之前先弄清四区差别、雪况和山路通行，别到了现场才临时挑，体验会差很多。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%96%AF%E8%AF%BA%E5%A4%B8%E5%B0%94%E7%B1%B3%E4%B9%8B%E5%B7%85",
+      "language_code": "zh",
+      "interest_id": 4,
+      "historical_date": "2026-12-31",
+      "fact_region": "每日中文维基通识",
+      "related_topics": [
+        "维基百科",
+        "通识"
+      ]
+    },
+    {
+      "id": 2026123109,
+      "title": "铁山港区是什么？广西北海的一个临海市辖区，别只当成港口名",
+      "content": "如果你看北海地图、查港口物流或听南珠故事，就会碰到铁山港区。它不是村也不是港口本身，而是北海市下辖的市辖区：1994年从合浦县析出南康镇、营盘镇设立，面积394平方公里，境内有白龙珍珠城，和港口、临港产业、南珠文化都有关。",
+      "source": "https://zh.wikipedia.org/wiki/%E9%93%81%E5%B1%B1%E6%B8%AF%E5%8C%BA",
+      "language_code": "zh",
+      "interest_id": 4,
+      "historical_date": "2026-12-31",
+      "fact_region": "每日中文维基通识",
+      "related_topics": [
+        "广西地理",
+        "行政区划",
+        "北海",
+        "港口"
+      ]
+    },
+    {
+      "id": 2026123110,
+      "title": "cursor/plugins",
+      "content": "TypeScript · ★ 32,440 · 🍴 3,428 · 📈 2,631 stars today · Cursor plugin specification and official plugins",
+      "source": "https://github.com/cursor/plugins",
+      "language_code": "zh",
+      "interest_id": 5,
+      "historical_date": "2026-12-31",
+      "fact_region": "GitHub 爆火开源 & HN 热议",
+      "related_topics": [
+        "GitHub",
+        "开源",
+        "GitHub Trending"
+      ]
+    },
+    {
+      "id": 2026123111,
+      "title": "0x0funky/agent-sprite-forge",
+      "content": "Python · ★ 14,654 · 🍴 1,181 · 📈 2,252 stars today · Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "source": "https://github.com/0x0funky/agent-sprite-forge",
+      "language_code": "zh",
+      "interest_id": 5,
+      "historical_date": "2026-12-31",
+      "fact_region": "GitHub 爆火开源 & HN 热议",
+      "related_topics": [
+        "GitHub",
+        "开源",
+        "GitHub Trending"
+      ]
+    },
+    {
+      "id": 2026123112,
+      "title": "mattpocock/skills",
+      "content": "Shell · ★ 362,209 · 🍴 30,631 · 📈 1,703 stars today · Skills for Real Engineers. Straight from my .agents directory.",
+      "source": "https://github.com/mattpocock/skills",
+      "language_code": "zh",
+      "interest_id": 5,
+      "historical_date": "2026-12-31",
+      "fact_region": "GitHub 爆火开源 & HN 热议",
+      "related_topics": [
+        "GitHub",
+        "开源",
+        "GitHub Trending"
+      ]
+    },
+    {
+      "id": 2026123113,
+      "title": "OpenBMB/VoxCPM",
+      "content": "Python · ★ 46,593 · 🍴 5,279 · 📈 487 stars today · VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "source": "https://github.com/OpenBMB/VoxCPM",
+      "language_code": "zh",
+      "interest_id": 5,
+      "historical_date": "2026-12-31",
+      "fact_region": "GitHub 爆火开源 & HN 热议",
+      "related_topics": [
+        "GitHub",
+        "开源",
+        "GitHub Trending"
+      ]
+    },
+    {
+      "id": 2026123114,
+      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+      "content": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+      "source": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+      "language_code": "zh",
+      "interest_id": 6,
+      "historical_date": "2026-12-31",
+      "fact_region": "财经与行情洞察",
+      "related_topics": [
+        "财经",
+        "宏观",
+        "BBC Business"
+      ]
+    },
+    {
+      "id": 2026123115,
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "content": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+      "source": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "language_code": "zh",
+      "interest_id": 6,
+      "historical_date": "2026-12-31",
+      "fact_region": "财经与行情洞察",
+      "related_topics": [
+        "财经",
+        "宏观",
+        "BBC Business"
+      ]
+    },
+    {
+      "id": 2026123116,
+      "title": "提示词缓存：把长文档放到提示词前面，就行？账单能降八成",
+      "content": "你每天往 AI 里贴同一份 5 万字文档，账单可能一大半都在重复算同一段内容。提示词缓存就是让模型把“算过的前半段”存起来，下次直接跳过；读取缓存通常只收原价的一折，长文档助手省八成很常见。这跟你的关系是：用 AI 做知识库问答或代码助手时，只要把“内容始终不变的部分放前面、每次会变的部分放后面”，不用换模型也能明显省钱。",
+      "source": "AI 时代新知图谱",
+      "language_code": "zh",
+      "interest_id": 7,
+      "historical_date": "2026-12-31",
+      "fact_region": "AI 时代广覆盖新知",
+      "related_topics": [
+        "缓存",
+        "成本优化",
+        "API"
+      ]
+    },
+    {
+      "id": 2026123117,
+      "title": "投机解码：小模型先猜，大模型后审，吐字快一倍还不丢质量",
+      "content": "你问 AI 问题时它一个字一个字往外蹦，慢得让人着急，原因是大模型每吐一个字都要把全部参数搬一遍，算力都花在搬数据上了。投机解码的巧思是：先让一个便宜的小模型一口气猜几个字，再让大模型一次性给这批猜测打分，猜对的全收，猜错的从第一个错的地方改掉重来。因为最后拍板的还是大模型，所以输出质量不丢，速度却能翻倍。这跟你的关系就是：以后听到“本地模型慢”“API 响应慢”，先别急着换硬件，可能只是没开这个模式。",
+      "source": "AI 时代新知图谱",
+      "language_code": "zh",
+      "interest_id": 7,
+      "historical_date": "2026-12-31",
+      "fact_region": "AI 时代广覆盖新知",
+      "related_topics": [
+        "投机解码",
+        "推理加速",
+        "大模型原理",
+        "本地部署"
+      ]
+    },
+    {
+      "id": 2026123118,
+      "title": "AI 写量化回测漏了一行代码，把全年亏两成算成了赚三成",
+      "content": "如果你让 AI 帮你写炒股或炒币的回测程序，这条很值得看：帖主发现代码少了一行「错开一天」的处理（shift(1)，意思是用昨天的数据算今天的收益），于是真实一年亏 19.8% 的策略，被算成了赚 31.5%。问题不在 AI 笨，而是回测这类「差一点就全错」的活，关键假设必须自己复核，否则虚假的盈利会让人拿真钱去亏。",
+      "source": "https://www.v2ex.com/t/1265667",
+      "language_code": "zh",
+      "interest_id": 8,
+      "historical_date": "2026-12-31",
+      "fact_region": "今日国内热榜精选",
+      "related_topics": [
+        "V2EX",
+        "AI编程",
+        "量化回测",
+        "风险意识"
+      ]
+    },
+    {
+      "id": 2026123119,
+      "title": "Python 3.15 正式发布，官方又塞进了一批新东西",
+      "content": "如果你日常用的脚本、小工具、数据分析项目跑在 Python 上，这条跟你有关：3.15 正式版来了，官方这次带来了不少新特性。实际影响是接下来几个月常用第三方库会陆续跟进适配，升级时可能遇到零星报错。评论区是老手交流「哪些改动真香、哪些要小心」的地方，动手升级前先扫一眼能省不少时间。",
+      "source": "https://www.v2ex.com/t/1248327",
+      "language_code": "zh",
+      "interest_id": 8,
+      "historical_date": "2026-12-31",
+      "fact_region": "今日国内热榜精选",
+      "related_topics": [
+        "V2EX",
+        "Python",
+        "版本发布",
+        "开发环境"
+      ]
+    },
+    {
+      "id": 2026123120,
+      "title": "开源作者在讨论：要不要在协议里加一条「禁止 AI 使用」",
+      "content": "越来越多开源作者发现，自己免费放出的代码被 AI 拿去训练、再吐出来卖钱，于是有人提议在原有宽松的 MIT 协议上再加一条「不许 Claude 等 AI 使用」（也就是给代码使用范围加限制）。这跟你也有关系：你以后下载的开源工具可能突然多出这类条款，公司项目里用开源代码时得重新核对一遍，别踩授权风险。",
+      "source": "https://www.v2ex.com/t/1268877",
+      "language_code": "zh",
+      "interest_id": 8,
+      "historical_date": "2026-12-31",
+      "fact_region": "今日国内热榜精选",
+      "related_topics": [
+        "V2EX"
+      ]
+    }
+  ]
+}

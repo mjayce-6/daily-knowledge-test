@@ -1,0 +1,90 @@
+{
+  "latest_date": "2026-12-31",
+  "dates": [
+    "2026-12-31"
+  ],
+  "fact_count": 20,
+  "updated_at": "2026-12-31T04:29:01+08:00",
+  "topics": [
+    {
+      "id": 1,
+      "key": "ai-frontier",
+      "name": "AI 前沿与大模型",
+      "english_name": "AI Frontier",
+      "description": "最新大模型、Agent / MCP / 多模态开源项目动态与行业风向",
+      "icon": "sparkles",
+      "color": "#6366F1",
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "key": "kling-anime",
+      "name": "AI 视频/动漫与创作全流程",
+      "english_name": "AI Video & Workflows",
+      "description": "不只可灵——盘点爆火 AI 视频/动漫/配音开源项目（Wan/HunyuanVideo/ComfyUI/Remotion/可灵等）及完整成片流程步骤",
+      "icon": "film",
+      "color": "#EC4899",
+      "enabled": true
+    },
+    {
+      "id": 3,
+      "key": "project-radar",
+      "name": "项目拓展与新工具雷达",
+      "english_name": "Project Radar",
+      "description": "结合本机方向盘点值得知道的开源项目与做事全局流程（知道即可，具体让 AI 干）",
+      "icon": "radar",
+      "color": "#0EA5E9",
+      "enabled": true
+    },
+    {
+      "id": 4,
+      "key": "wikitok-zh",
+      "name": "每日中文维基通识",
+      "english_name": "WikiTok ZH",
+      "description": "实时抓取中文维基百科有趣词条与跨学科通识卡片",
+      "icon": "book-open",
+      "color": "#10B981",
+      "enabled": true
+    },
+    {
+      "id": 5,
+      "key": "github-hn",
+      "name": "GitHub 爆火开源 & HN 热议",
+      "english_name": "GitHub & HN",
+      "description": "实时抓取 GitHub Trending 与 Hacker News 热点，总结这个开源项目是做什么的、能帮你干嘛",
+      "icon": "flame",
+      "color": "#F59E0B",
+      "enabled": true
+    },
+    {
+      "id": 6,
+      "key": "finance-macro",
+      "name": "财经与行情洞察",
+      "english_name": "Finance & Macro",
+      "description": "全球科技/宏观财经要闻与关键资产行情摘要（对接 DailyBrief 原生板块）",
+      "icon": "trending-up",
+      "color": "#EF4444",
+      "enabled": true
+    },
+    {
+      "id": 7,
+      "key": "ai-era-broad",
+      "name": "AI 时代广覆盖新知",
+      "english_name": "AI Era Atlas",
+      "description": "跨领域概念图谱轮换：前沿概念、效率工具、科技史、商业模式与做事框架",
+      "icon": "compass",
+      "color": "#8B5CF6",
+      "enabled": true
+    },
+    {
+      "id": 8,
+      "key": "cn-hot-trends",
+      "name": "今日国内热榜精选",
+      "english_name": "CN Hot Trends",
+      "description": "对接 DailyHotApi / V2EX / 少数派实时中文热议，过滤八卦只留高价值信号",
+      "icon": "zap",
+      "color": "#F97316",
+      "enabled": true
+    }
+  ]
+}
