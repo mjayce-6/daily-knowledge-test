@@ -446,5 +446,13 @@
 <p>---</p>
 <p>*来源：V2EX（V2EX） | 引擎：deepseek:deepseek-flash* | [原文链接](https://www.v2ex.com/t/1268877)</p>]]></description>
     </item>
+    <item>
+      <title><![CDATA[【Muse 小教程】AI 漫剧从 0 到发布：一个人跑通的完整工作流]]></title>
+      <link>https://raw.githubusercontent.com/mjayce-6/daily-knowledge-test/main/api/feed.xml</link>
+      <guid isPermaLink="false">muse-tutorial-manju-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 08:30:00 +0800</pubDate>
+      <category>Muse 小教程</category><category>AI漫剧</category><category>视频制作</category><category>副业</category>
+      <description><![CDATA[<p><strong>[Muse 原创教程]</strong> 漫剧不是先学软件，而是先跑通一条流水线：选题→剧本→分镜→定妆→生图→生视频→配音→剪辑→发布→复盘。</p><p><strong>1 选题（10分钟）</strong>：只选有现成受众的题材：重生逆袭、赘婿、末世囤货、真假千金。先去抖音/快手搜同类爆款，看前3秒钩子和评论区骂点，那就是你的差异化。</p><p><strong>2 剧本（AI写，你改）</strong>：让大模型按「每集1个冲突+1个反转+结尾钩子」写60-90秒分镜脚本，每镜一句话画面描述。台词短、狠、口语化。</p><p><strong>3 定妆（最关键）</strong>：先生成主角三视图和固定服装，之后所有镜头都用同一张参考图锁脸锁衣服；角色漂移是漫剧弃剧第一原因。</p><p><strong>4 生图生视频</strong>：分镜图先行（便宜、可控），确认构图后再图生视频（可灵/即梦/Wan），每镜3-5秒，只动一个动作，复杂动作必崩。</p><p><strong>5 配音剪辑</strong>：TTS选带情绪的音色，语速1.1倍；剪映里字幕放大、音效卡点、BGM压低，封面只写一句冲突话。</p><p><strong>6 发布复盘</strong>：固定时间日更，看完播率而不是点赞：前3秒流失高就换钩子，中段流失高就删镜头。跑通10集再谈变现（平台分成、小说推文、带货）。</p><p><strong>认知突破点</strong>：漫剧赚钱的不是画质，是选题×更新速度×完播率；工具每半年换一茬，流水线思维不过期。你不用全会，指挥AI逐步落地即可。</p>]]></description>
+    </item>
   </channel>
 </rss>
