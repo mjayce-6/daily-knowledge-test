@@ -5,7 +5,59 @@
     <link>https://mjayce-6.github.io/daily-knowledge-test/board/</link>
     <description>不必亲自学会，只需知道：什么开源项目火、都是做什么的、做事的完整流程是什么</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 16:12:45 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 16:18:33 +0800</lastBuildDate>
+    <item>
+      <title><![CDATA[Elon Musk 称新款 Grok 定名 Grok 5 并向少数用户开放 beta]]></title>
+      <link>https://daily.juya.uk/</link>
+      <guid isPermaLink="false">juya-2026-12-31-70532</guid>
+      <pubDate>Thu, 31 Dec 2026 16:18:33 +0800</pubDate>
+      <category>AI 前沿与大模型</category><category>模型发布</category><category>橘鸦AI早报</category>
+      <description><![CDATA[<p><strong>[实时抓取]</strong> 橘鸦AI早报</p><p>Elon Musk 发文表示，此前仅在内部测试的新款 Grok 模型，目前在 Tesla 和 SpaceX 的部分实际工程基准测试中，已超过所有公开发布的前沿模型，且仍在持续提升，因此认为将其命名为 Grok 5 很合理。他还表示，目前已向少数选定用户开放 Grok 5 beta 的使用，以收集反馈，了解还有哪些仍需打磨的细节。Elon Musk 发文表示，</p><hr/><h2>Elon Musk 称新款 Grok 定名 Grok 5 并向少数用户开放 beta</h2>
+<blockquote>t; 数据来源：橘鸦AI早报（2026-12-31 · 模型发布）</blockquote>
+<h3>这是什么</h3>
+<p>Elon Musk 发文表示，此前仅在内部测试的新款 Grok 模型，目前在 Tesla 和 SpaceX 的部分实际工程基准测试中，已超过所有公开发布的前沿模型，且仍在持续提升，因此认为将其命名为 Grok 5 很合理。他还表示，目前已向少数选定用户开放 Grok 5 beta 的使用，以收集反馈，了解还有哪些仍需打磨的细节。Elon Musk 发文表示，新款 Grok 模型目前在 Tesla 和 SpaceX 的部分实际工程基准测试中，已超过所有公开发布的前沿模型，且仍在持续提升，因此认为将其命名为 Grok 5 很合理。他同时表示，目前已向少数选定用户开放 Grok 5 beta 的使用，以收集反馈，了解还有哪些有待打磨的细节问题。此前，Elon Musk 曾以 Grok 4.8 预告新一代模型进展，并于 12 月 29 日称下一款 Grok 模型仅在 SpaceX、Tesla 及可信合作伙伴内部进行 beta 测试；如今随着模型表现持续提升，他转而将其命名为 Grok 5，并公布已向少数选定用户开放 beta 使用。</p>
+<h3>跟你有什么关系</h3>
+<p>新模型发布意味着你能用到的工具又变强/变便宜了：先知道它强在哪、在哪能用（官网/API/开源权重）、价格如何，再决定要不要换。细节以官方发布为准。</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[阿里巴巴发布图像生成与编辑模型 Qwen-Image-3.5]]></title>
+      <link>https://daily.juya.uk/</link>
+      <guid isPermaLink="false">juya-2026-12-31-16580</guid>
+      <pubDate>Thu, 31 Dec 2026 16:18:33 +0800</pubDate>
+      <category>AI 前沿与大模型</category><category>模型发布</category><category>橘鸦AI早报</category>
+      <description><![CDATA[<p><strong>[实时抓取]</strong> 橘鸦AI早报</p><p>阿里巴巴发布图像生成与编辑模型 Qwen-Image-3.5，支持文生图、图生图和多轮连续编辑，生成速度和指令遵循较上代均有提升。阿里巴巴称，模型能将改动限定在指定区域，超过 100 轮编辑后未修改区域仍保持像素级一致。它单次最多可融合 10 张参考图并协调比例与光影，支持原生输出 RGBA 透明图像，还能渲染数十种语言文字，Agent 模式可联网搜索补充场</p><hr/><h2>阿里巴巴发布图像生成与编辑模型 Qwen-Image-3.5</h2>
+<blockquote>t; 数据来源：橘鸦AI早报（2026-12-31 · 模型发布）</blockquote>
+<h3>这是什么</h3>
+<p>阿里巴巴发布图像生成与编辑模型 Qwen-Image-3.5，支持文生图、图生图和多轮连续编辑，生成速度和指令遵循较上代均有提升。阿里巴巴称，模型能将改动限定在指定区域，超过 100 轮编辑后未修改区域仍保持像素级一致。它单次最多可融合 10 张参考图并协调比例与光影，支持原生输出 RGBA 透明图像，还能渲染数十种语言文字，Agent 模式可联网搜索补充场景知识，现已上线阿里云百炼。阿里巴巴发布图像生成与编辑一体化模型 Qwen-Image-3.5，支持文生图、图生图和多轮连续编辑，相比上一代在生成速度和指令遵循方面均有提升。阿里巴巴称，模型能将改动限定在指定区域，在超过 100 轮连续编辑后，其余区域仍能保持像素级一致，保留人物面貌、字迹与背景细节；千问官方公众号另称，该模型在 Arena 单图编辑盲测榜以 1481 分居国产模型第一、全球第二。在多图控制与设计落地方面，Qwen-Image-3.5 单次请求最多可融合 10 张参考图，在保留主体特征的同时统一比例、透视与光影；支持原生输出带 Alpha 通道的 RGBA 透明图像，可直接生成透明素材、编辑既有透明图或从照片中提取主体。此外，模型原生支持中、英、日、韩、阿拉伯语等数十种语言文字渲染，可根据目标语言调整多市场版式与阅读方向，其 Agent 模式还可结合联网搜索补充场景相关的世界知识。目前该模型已上线阿里云百炼与千问 AI 平台。</p>
+<h3>跟你有什么关系</h3>
+<p>新模型发布意味着你能用到的工具又变强/变便宜了：先知道它强在哪、在哪能用（官网/API/开源权重）、价格如何，再决定要不要换。细节以官方发布为准。</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[阿里巴巴发布 Qwen-Audio-4 系列语音模型]]></title>
+      <link>https://daily.juya.uk/</link>
+      <guid isPermaLink="false">juya-2026-12-31-11513</guid>
+      <pubDate>Thu, 31 Dec 2026 16:18:33 +0800</pubDate>
+      <category>AI 前沿与大模型</category><category>模型发布</category><category>橘鸦AI早报</category>
+      <description><![CDATA[<p><strong>[实时抓取]</strong> 橘鸦AI早报</p><p>阿里巴巴发布 Qwen-Audio-4 系列语音模型，包括用于实时交互的 Qwen-Audio-4-Live、语音合成的 Qwen-Audio-4-TTS 和语音识别的 Qwen-Audio-4-ASR。Live 能边听边说并在对话中执行任务，TTS 支持 138 种语言和 24 种方言，ASR 能实时区分说话人。阿里巴巴发布 Qwen-Audio-4 系列</p><hr/><h2>阿里巴巴发布 Qwen-Audio-4 系列语音模型</h2>
+<blockquote>t; 数据来源：橘鸦AI早报（2026-12-31 · 模型发布）</blockquote>
+<h3>这是什么</h3>
+<p>阿里巴巴发布 Qwen-Audio-4 系列语音模型，包括用于实时交互的 Qwen-Audio-4-Live、语音合成的 Qwen-Audio-4-TTS 和语音识别的 Qwen-Audio-4-ASR。Live 能边听边说并在对话中执行任务，TTS 支持 138 种语言和 24 种方言，ASR 能实时区分说话人。阿里巴巴发布 Qwen-Audio-4 系列语音模型，包括用于实时交互的 Qwen-Audio-4-Live、语音合成的 Qwen-Audio-4-TTS 和语音识别的 Qwen-Audio-4-ASR。Live 支持全双工交互并能在连续对话中执行任务，TTS 支持 138 种语言和 24 种方言，ASR 可识别 153 种语言并实时区分说话人。Artificial Analysis 评测显示，Qwen-Audio-4-TTS 在两项英语语音榜单均排名第 1，在普通话榜单排名第 3。该系列部分后训练使用阿里巴巴自研平头哥真武 810 芯片，目前通过阿里云及千问 AI 平台提供 API，TTS 暂未面向全球开放。</p>
+<h3>跟你有什么关系</h3>
+<p>新模型发布意味着你能用到的工具又变强/变便宜了：先知道它强在哪、在哪能用（官网/API/开源权重）、价格如何，再决定要不要换。细节以官方发布为准。</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[三呆科技发布视频生成模型 MAGI-2.5]]></title>
+      <link>https://daily.juya.uk/</link>
+      <guid isPermaLink="false">juya-2026-12-31-1197</guid>
+      <pubDate>Thu, 31 Dec 2026 16:18:33 +0800</pubDate>
+      <category>AI 前沿与大模型</category><category>模型发布</category><category>橘鸦AI早报</category>
+      <description><![CDATA[<p><strong>[实时抓取]</strong> 橘鸦AI早报</p><p>三呆科技发布视频生成模型 MAGI-2.5 并全面开放使用，官方称新模型改善了高速运动画面的稳定性、声音层次和人物表演。单次可混合参考图片、视频和音频，素材上限从 20 个增至 70 个，价格保持与 MAGI-2 一致。三呆科技发布视频生成模型 MAGI-2.5 并全面开放使用。新模型支持混合输入图片、视频和音频，单次参考素材上限从 20 个增至 70 个。</p><hr/><h2>三呆科技发布视频生成模型 MAGI-2.5</h2>
+<blockquote>t; 数据来源：橘鸦AI早报（2026-12-31 · 模型发布）</blockquote>
+<h3>这是什么</h3>
+<p>三呆科技发布视频生成模型 MAGI-2.5 并全面开放使用，官方称新模型改善了高速运动画面的稳定性、声音层次和人物表演。单次可混合参考图片、视频和音频，素材上限从 20 个增至 70 个，价格保持与 MAGI-2 一致。三呆科技发布视频生成模型 MAGI-2.5 并全面开放使用。新模型支持混合输入图片、视频和音频，单次参考素材上限从 20 个增至 70 个。在全能参考模式下，单次最多可使用 50 张图片、10 段视频和 10 段音频。三呆科技称，相比 MAGI-2，新模型改善了高速运动画面的稳定性、声音层次和人物表演，价格保持一致。1080p 即时生成 API 的输出价格为 0.5 元/秒，个人创作者可通过 Vidmuse 体验，三呆科技国内 API 平台同步上线该模型。</p>
+<h3>跟你有什么关系</h3>
+<p>新模型发布意味着你能用到的工具又变强/变便宜了：先知道它强在哪、在哪能用（官网/API/开源权重）、价格如何，再决定要不要换。细节以官方发布为准。</p>]]></description>
+    </item>
     <item>
       <title><![CDATA[AI 视频与动漫全流程架构：不用学按钮，从工具地图到指挥 AI 成片]]></title>
       <link>https://mjayce-6.github.io/daily-knowledge-test/board/</link>
