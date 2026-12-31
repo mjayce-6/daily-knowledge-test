@@ -5,12 +5,12 @@
     <link>https://mjayce-6.github.io/daily-knowledge-test/board/</link>
     <description>不必亲自学会，只需知道：什么开源项目火、都是做什么的、做事的完整流程是什么</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 08:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 16:12:45 +0800</lastBuildDate>
     <item>
       <title><![CDATA[AI 视频与动漫全流程架构：不用学按钮，从工具地图到指挥 AI 成片]]></title>
       <link>https://mjayce-6.github.io/daily-knowledge-test/board/</link>
-      <guid isPermaLink="false">daily-hub-kling-anime-wf-11-2026-12-31-1</guid>
-      <pubDate>Thu, 31 Dec 2026 08:00:00 +0800</pubDate>
+      <guid isPermaLink="false">daily-hub-kling-anime-wf-11-2026-12-31-1-r2</guid>
+      <pubDate>Thu, 31 Dec 2026 16:12:45 +0800</pubDate>
       <category>AI 视频/动漫与创作全流程</category><category>AI视频工作流</category><category>开源与商用工具</category><category>零基础指挥AI</category>
       <description><![CDATA[<p><strong>[流程知识图谱]</strong> AI 创作全局流程地图</p><p>这跟你有什么关系？就算你完全不懂剪辑、不会画画、不想背任何参数，现在也能用 AI 把想法做成短视频、动漫或带货片，甚至靠内容变现。真正决定成败的不是你有多会点按钮，而是你知不知道哪一步该派哪个 AI 上场、怎么把模糊需求拆成可执行的指令。这篇文章把目前主流的开源与商用视频、动漫、配音工具按分工拆解，给出从选题到变现的 7 步流水线，以及可直接复制的“甩锅式”提示词模板。</p><hr/><h3>🔥 它是什么 / 为什么火</h3>
 <p>AI 视频与动漫创作已经从“单点玩具”进化成“分工流水线”。以前一个人做动漫或高质量口播片要耗费几周，现在靠大模型写脚本、扩散模型（把噪点一步步洗成画面的生成算法）出图出镜、语音合成（把文字变成像真人的声音）配音，单人也能跑通完整产能。</p>
@@ -46,8 +46,8 @@
     <item>
       <title><![CDATA[极轻量 Agent 框架风向：为什么几千行的小内核正在取代臃肿编排]]></title>
       <link>https://mjayce-6.github.io/daily-knowledge-test/board/</link>
-      <guid isPermaLink="false">daily-hub-project-radar-radar-11-2026-12-31-3</guid>
-      <pubDate>Thu, 31 Dec 2026 08:00:00 +0800</pubDate>
+      <guid isPermaLink="false">daily-hub-project-radar-radar-11-2026-12-31-3-r2</guid>
+      <pubDate>Thu, 31 Dec 2026 16:12:45 +0800</pubDate>
       <category>项目拓展与新工具雷达</category><category>极轻量Agent</category><category>nanobot思路</category><category>LLM网关</category>
       <description><![CDATA[<p><strong>[流程知识图谱]</strong> 本机方向拓展雷达</p><p>这跟你有什么关系：如果你正用大模型做论文检索、自动写稿或搭网关，以前动辄几十万行代码、层层套娃的 Agent 框架往往卡死、烧钱还难排错。现在开源圈流行像 nanobot 那样只留几千行核心代码的极轻量 Agent，把大脑、工具和网关拆清楚，你更省心、更可控，也更容易让 AI 帮你直接拼装出能干活的流水线。</p><hr/><h3>🔥 它是什么 / 为什么火</h3>
 <p>极轻量 Agent（自主干活的 AI 程序）框架，指的是去掉花哨的图形编排和重型抽象，只保留“循环调用模型 + 执行工具 + 保存状态”几千行核心代码的极简范式。以 nanobot 这类思路为代表，它把原本黑盒的智能体拆成看得见、改得动的积木。</p>
@@ -71,8 +71,8 @@
     <item>
       <title><![CDATA[桌面操作模型（Computer Use）进展：能替你点鼠标，但离接管重活还差一截]]></title>
       <link>https://mjayce-6.github.io/daily-knowledge-test/board/</link>
-      <guid isPermaLink="false">daily-hub-project-radar-radar-12-2026-12-31-4</guid>
-      <pubDate>Thu, 31 Dec 2026 08:00:00 +0800</pubDate>
+      <guid isPermaLink="false">daily-hub-project-radar-radar-12-2026-12-31-4-r2</guid>
+      <pubDate>Thu, 31 Dec 2026 16:12:45 +0800</pubDate>
       <category>项目拓展与新工具雷达</category><category>Computer Use</category><category>RPA混合自动化</category><category>MCP工具生态</category>
       <description><![CDATA[<p><strong>[流程知识图谱]</strong> 本机方向拓展雷达</p><p>这跟你有什么关系？如果你平时靠脚本、RPA（机器人流程自动化，就是让电脑自动干活的工具）或协议抓包做自动化，桌面操作模型能帮你省掉一部分前期摸索，但还不能直接替代稳定的后台自动化。它现在最擅长演示、低频任务和跨软件探路；一旦上量、要求秒级响应或零失误，延迟和准确率就会露馅。</p><hr/><h3>🔥 它是什么 / 为什么火</h3>
 <p>桌面操作模型的核心思路，是让 AI 直接“看懂”屏幕画面，再模拟鼠标点击和键盘输入去操作软件，不再死磕代码接口。它之所以火，是因为很多老软件没有开放 API（应用程序接口，相当于软件留给外部程序调用的插口），过去只能靠写死坐标或维护脆弱脚本。</p>
@@ -96,8 +96,8 @@
     <item>
       <title><![CDATA[白酒里那股菠萝香从哪来？一种叫己酸乙酯的化学物质]]></title>
       <link>https://zh.wikipedia.org/wiki/%E5%B7%B1%E9%85%B8%E4%B9%99%E9%85%AF</link>
-      <guid isPermaLink="false">daily-hub-wikitok-zh-wiki:己酸乙酯-2026-12-31-6</guid>
-      <pubDate>Thu, 31 Dec 2026 08:00:00 +0800</pubDate>
+      <guid isPermaLink="false">daily-hub-wikitok-zh-wiki:己酸乙酯-2026-12-31-6-r2</guid>
+      <pubDate>Thu, 31 Dec 2026 16:12:45 +0800</pubDate>
       <category>每日中文维基通识</category><category>化学通识</category><category>白酒香气</category><category>食品香精</category>
       <description><![CDATA[<p><strong>[实时抓取]</strong> 中文维基百科</p><p>你喝白酒时闻到的菠萝香、苹果香，很多来自己酸乙酯。它是无色至淡黄色的果香液体，不溶于水但溶于酒精，也是食品香精和烟用香精的常用原料。工业上它是用己酸和乙醇在硫酸催化下发生酯化反应，再经中和、水洗、分馏得来的。知道它，能看懂成分表，也能看懂酒香怎么调出来。</p><hr/><h3>🔥 它是什么 / 为什么火</h3>
 <p>己酸乙酯，又叫正己酸乙酯，是一种自带浓烈果香的液体，颜色从无色到淡黄，闻起来像菠萝或苹果。它的关键在于：它不溶于水，但溶于酒精，而且带有明显的果香味。</p>
@@ -129,8 +129,8 @@
     <item>
       <title><![CDATA[硅谷开始抢传统“苦生意”：AI改造会计、物业等低毛利行业迎来小团队机会]]></title>
       <link>https://www.wsj.com/articles/now-wanted-in-silicon-valley-ho-hum-businesses-with-thin-profit-margins-ab07de5f?mod=rss_markets_main</link>
-      <guid isPermaLink="false">daily-hub-finance-macro-https://www.wsj.com/articles/now-wanted-in-silicon-valley-ho-hum-businesses-with-thin-profit-margins-ab07de5f?mod=rss_markets_main-2026-12-31-7</guid>
-      <pubDate>Thu, 31 Dec 2026 08:00:00 +0800</pubDate>
+      <guid isPermaLink="false">daily-hub-finance-macro-https://www.wsj.com/articles/now-wanted-in-silicon-valley-ho-hum-businesses-with-thin-profit-margins-ab07de5f?mod=rss_markets_main-2026-12-31-7-r2</guid>
+      <pubDate>Thu, 31 Dec 2026 16:12:45 +0800</pubDate>
       <category>财经与商机雷达</category><category>AI落地</category><category>传统改造</category><category>小团队商机</category>
       <description><![CDATA[<p><strong>[实时抓取]</strong> WSJ Markets</p><p>这跟你有什么关系：大厂都在卷烧钱的模型，普通人和小团队反而更容易在没人盯的传统行业里靠AI赚实钱。硅谷风投（VC，帮创业公司出钱的机构）正把AI和并购带进会计、物业管理等低毛利生意，说明“用AI帮传统老板省人工、理账目”的交付需求正在爆发。</p><hr/><h3>🔥 它是什么 / 为什么火</h3>
 <p>硅谷资本不再只追光鲜的AI大模型，而是盯上会计、物业管理、家政调度这类利润薄、流程脏累的传统服务业。火的原因很简单：大模型越来越便宜，真正的瓶颈变成“最后一公里交付”。</p>
@@ -156,8 +156,8 @@
     <item>
       <title><![CDATA[中国 DeepSeek 引爆 AI 算力大跌：英伟达暴跌16%，推理降本改写创业账本]]></title>
       <link>https://www.wsj.com/articles/nikkei-may-rise-as-weak-yen-raises-earnings-hopes-776a8056?mod=rss_markets_main</link>
-      <guid isPermaLink="false">daily-hub-finance-macro-https://www.wsj.com/articles/nikkei-may-rise-as-weak-yen-raises-earnings-hopes-776a8056?mod=rss_markets_main-2026-12-31-8</guid>
-      <pubDate>Thu, 31 Dec 2026 08:00:00 +0800</pubDate>
+      <guid isPermaLink="false">daily-hub-finance-macro-https://www.wsj.com/articles/nikkei-may-rise-as-weak-yen-raises-earnings-hopes-776a8056?mod=rss_markets_main-2026-12-31-8-r2</guid>
+      <pubDate>Thu, 31 Dec 2026 16:12:45 +0800</pubDate>
       <category>财经与商机雷达</category><category>DeepSeek</category><category>算力降本</category><category>API套利</category>
       <description><![CDATA[<p><strong>[实时抓取]</strong> WSJ Markets</p><p>这跟你有什么关系：算力（GPU，显卡集群的算力）不再是只有巨头才玩得起的死局，模型降本会直接拉低你做AI工具、API中转或自动化服务的成本。美股因中国初创公司DeepSeek引发抛售，英伟达跌16%，市场开始重新定价“贵芯片”的护城河。</p><hr/><h3>🔥 它是什么 / 为什么火</h3>
 <p>美股科技股遭遇广泛抛售，纳斯达克领跌，AI基础设施板块重挫，英伟达（Nvidia，AI芯片龙头）下跌16%，导火索是中国AI公司DeepSeek带来的效率冲击。大家突然怀疑：是不是不需要堆那么多天价显卡也能跑出好效果？</p>
@@ -183,8 +183,8 @@
     <item>
       <title><![CDATA[浏览器里直接生图、生视频、生音乐：Diffusers.js 开源前端生成引擎]]></title>
       <link>https://huggingface.co/blog/diffusersjs</link>
-      <guid isPermaLink="false">daily-hub-ai-frontier-https://huggingface.co/blog/diffusersjs-2026-12-31-1</guid>
-      <pubDate>Thu, 31 Dec 2026 08:00:00 +0800</pubDate>
+      <guid isPermaLink="false">daily-hub-ai-frontier-https://huggingface.co/blog/diffusersjs-2026-12-31-1-r2</guid>
+      <pubDate>Thu, 31 Dec 2026 16:12:45 +0800</pubDate>
       <category>AI 前沿与大模型</category><category>端侧AI</category><category>浏览器生成</category><category>降本增效</category>
       <description><![CDATA[<p><strong>[实时抓取]</strong> Hugging Face Blog</p><p>这跟你有什么关系？以后做网页工具、互动作品或原型演示，可能不用再租昂贵的云端显卡，用户打开浏览器就能本地跑生成式 AI。Diffusers.js（把原本跑在服务器上的扩散生成模型搬进前端的库）让图片、视频和音乐生成直接发生在本地设备里，兼顾隐私、零排队和更低成本。</p><hr/><h3>🔥 它是什么 / 为什么火</h3>
 <p>Diffusers.js 是面向浏览器的生成式 AI 工具库，核心是把原本依赖云端 GPU 的图像、视频和音乐生成能力，搬到用户自己的网页端本地运行。它之所以火，是因为把“算力上云”改成了“算力下沉”，既能减少服务器账单，也能让敏感素材不离开用户电脑。</p>
@@ -203,8 +203,8 @@
     <item>
       <title><![CDATA[一个补丁搞定全档位写代码 Agent：Qwen4 驾驭适配器来了]]></title>
       <link>https://huggingface.co/blog/qwen4-harness-adapters</link>
-      <guid isPermaLink="false">daily-hub-ai-frontier-https://huggingface.co/blog/qwen4-harness-adapters-2026-12-31-2</guid>
-      <pubDate>Thu, 31 Dec 2026 08:00:00 +0800</pubDate>
+      <guid isPermaLink="false">daily-hub-ai-frontier-https://huggingface.co/blog/qwen4-harness-adapters-2026-12-31-2-r2</guid>
+      <pubDate>Thu, 31 Dec 2026 16:12:45 +0800</pubDate>
       <category>AI 前沿与大模型</category><category>编程Agent</category><category>模型微调</category><category>工程效率</category>
       <description><![CDATA[<p><strong>[实时抓取]</strong> Hugging Face Blog</p><p>这跟你有什么关系？如果你用 AI 帮写程序或做自动化任务，最烦的是“简单任务太慢、复杂任务太笨”。Qwen4 harness adapters（一套针对智能体执行框架的微调补丁，也就是给模型加个可插拔的“工作习惯外挂”）试图用单个 LoRA 适配器（一种只改少量参数的轻量微调模块）兼顾不同推理强度的写代码表现。</p><hr/><h3>🔥 它是什么 / 为什么火</h3>
 <p>Qwen4 harness adapters 是为 Qwen4 搭配的单一 LoRA 适配器（轻量级微调补丁），目标是让写代码智能体在不同思考深度下都更稳、更省算力。它火的点在于“少折腾”：不用为每种任务或每个档位维护一堆模型权重，一个外挂就能改善执行手感。</p>
@@ -223,8 +223,8 @@
     <item>
       <title><![CDATA[你的 AI 助手真记住了吗？recall-eval 专门考智能体记性]]></title>
       <link>https://huggingface.co/blog/recall-eval</link>
-      <guid isPermaLink="false">daily-hub-ai-frontier-https://huggingface.co/blog/recall-eval-2026-12-31-3</guid>
-      <pubDate>Thu, 31 Dec 2026 08:00:00 +0800</pubDate>
+      <guid isPermaLink="false">daily-hub-ai-frontier-https://huggingface.co/blog/recall-eval-2026-12-31-3-r2</guid>
+      <pubDate>Thu, 31 Dec 2026 16:12:45 +0800</pubDate>
       <category>AI 前沿与大模型</category><category>Agent记忆</category><category>AI评测</category><category>可靠性</category>
       <description><![CDATA[<p><strong>[实时抓取]</strong> Hugging Face Blog</p><p>这跟你有什么关系？很多 AI 助手聊久了就“失忆”或张冠李戴，靠感觉很难判断到底哪版更靠谱。recall-eval（专门评估智能体记忆召回能力的评测工具）把“能不能把旧信息找出来、找得准不准”变成可量化的分数，帮你避开花里胡哨但记不住事的假聪明助手。</p><hr/><h3>🔥 它是什么 / 为什么火</h3>
 <p>recall-eval 是面向智能体记忆能力的评测方案，重点考察它在长对话、多轮任务或历史档案里能否准确检索出关键事实。它之所以受关注，是因为大家越来越发现：上下文窗口变大不等于“真记住”，缺一套硬核考卷就只能盲买。</p>
@@ -243,8 +243,8 @@
     <item>
       <title><![CDATA[零垃圾信息个人情报系统：从刷屏焦虑到每天 7:30 精选简报的四步搭建指南]]></title>
       <link>https://mjayce-6.github.io/daily-knowledge-test/board/</link>
-      <guid isPermaLink="false">daily-hub-kling-anime-wf-07-2026-12-31-4</guid>
-      <pubDate>Thu, 31 Dec 2026 08:00:00 +0800</pubDate>
+      <guid isPermaLink="false">daily-hub-kling-anime-wf-07-2026-12-31-4-r2</guid>
+      <pubDate>Thu, 31 Dec 2026 16:12:45 +0800</pubDate>
       <category>AI 视频/动漫与创作全流程</category><category>个人情报系统</category><category>零垃圾信息</category><category>AI工作流</category>
       <description><![CDATA[<p><strong>[流程知识图谱]</strong> AI 创作全局流程地图</p><p>这跟你每天刷手机的时间和注意力直接相关。与其每天人肉翻十几个 App 找灵感、却被热搜和标题党耗尽精力，不如搭一套个人情报雷达，让机器先帮你抓原材料、按胃口打分筛掉水货，每天早上 7:30 把真正有用的简报送到手边。你不需要自己写代码或调参数，只要看懂这套四步分工，以后就能直接把需求丢给 AI 帮你跑起来。</p><hr/><h3>🔥 它是什么 / 为什么火</h3>
 <p>「零垃圾信息」个人情报系统，本质上是一条自动化的认知流水线：先替你盯住全网信息源，再用大模型按你的兴趣做质检，最后定时推送成能快速消化的简报。它之所以火，是因为信息过载已经从“找不到”变成“筛不完”，大家越来越需要把注意力留给深度思考，而不是反复刷热榜。</p>
@@ -273,8 +273,8 @@
     <item>
       <title><![CDATA[AI 动漫与绘本角色不换脸指南：从定妆到连载的全局控图地图]]></title>
       <link>https://mjayce-6.github.io/daily-knowledge-test/board/</link>
-      <guid isPermaLink="false">daily-hub-kling-anime-wf-08-2026-12-31-5</guid>
-      <pubDate>Thu, 31 Dec 2026 08:00:00 +0800</pubDate>
+      <guid isPermaLink="false">daily-hub-kling-anime-wf-08-2026-12-31-5-r2</guid>
+      <pubDate>Thu, 31 Dec 2026 16:12:45 +0800</pubDate>
       <category>AI 视频/动漫与创作全流程</category><category>AI绘本控图</category><category>角色一致性</category><category>工作流架构</category>
       <description><![CDATA[<p><strong>[流程知识图谱]</strong> AI 创作全局流程地图</p><p>想用 AI 做绘本或动漫却总遇到主角每张图换脸？这跟你能不能做出完整故事直接相关。本文用大白话拆解开源与商用控图工具的分工、从零到成片的步骤，以及怎么把需求直接丢给 AI 干活，让你不用背参数也能稳住角色外观。</p><hr/><h3>🔥 它是什么 / 为什么火</h3>
 <p>AI 动漫与绘本控图，本质上是解决“同一个主角在连续画面里长一样”的问题。它之所以火，是因为创作者终于不用靠运气抽卡，而是能用分层方案把角色外观锁死。</p>
@@ -300,8 +300,8 @@
     <item>
       <title><![CDATA[MCP 协议热门开源榜单盘点：像拼乐高一样搭效率工具]]></title>
       <link>https://mjayce-6.github.io/daily-knowledge-test/board/</link>
-      <guid isPermaLink="false">daily-hub-project-radar-radar-07-2026-12-31-6</guid>
-      <pubDate>Thu, 31 Dec 2026 08:00:00 +0800</pubDate>
+      <guid isPermaLink="false">daily-hub-project-radar-radar-07-2026-12-31-6-r2</guid>
+      <pubDate>Thu, 31 Dec 2026 16:12:45 +0800</pubDate>
       <category>项目拓展与新工具雷达</category><category>MCP生态</category><category>开源榜单</category><category>RPA拼装</category>
       <description><![CDATA[<p><strong>[流程知识图谱]</strong> 本机方向拓展雷达</p><p>如果你平时还在为跨软件搬砖、写胶水代码发愁，这组 2026 年 MCP 开源榜单直接关系到你以后怎么搭自动化。它把浏览器、数据库、文档和工作流都变成可插拔的现成积木，你不需要从零写接口，直接让 AI 选轮子、连链路、跑流程即可。</p><hr/><h3>🔥 它是什么 / 为什么火</h3>
 <p>MCP（模型上下文协议，可以理解为 AI 界的 USB-C 通用插口）把原本零散的外部工具接入统一成了标准接口。2026 年热门开源项目已经从早期单点玩具，进化成覆盖浏览器、数据库、代码库和工作流的拼装版图：</p>
@@ -325,8 +325,8 @@
     <item>
       <title><![CDATA[零服务器成本架构：用 Cloudflare 与 GitHub Pages 拼出几乎 0 月费的全栈小站]]></title>
       <link>https://mjayce-6.github.io/daily-knowledge-test/board/</link>
-      <guid isPermaLink="false">daily-hub-project-radar-radar-08-2026-12-31-7</guid>
-      <pubDate>Thu, 31 Dec 2026 08:00:00 +0800</pubDate>
+      <guid isPermaLink="false">daily-hub-project-radar-radar-08-2026-12-31-7-r2</guid>
+      <pubDate>Thu, 31 Dec 2026 16:12:45 +0800</pubDate>
       <category>项目拓展与新工具雷达</category><category>零成本架构</category><category>Cloudflare全家桶</category><category>全栈小工具</category>
       <description><![CDATA[<p><strong>[流程知识图谱]</strong> 本机方向拓展雷达</p><p>这跟你有什么关系：如果你经常做效率小程序、个人小工具或对外接单页，最烦的不是写功能，而是每月还要为服务器交租金、盯宕机。这套组合拳把前端页面、后端接口、数据库和文件存储全拆成按量免费额度，让个人项目从上线第一天起就能把月成本压到接近 0，流量没起来之前几乎不用掏钱。</p><hr/><h3>🔥 它是什么 / 为什么火</h3>
 <p>这套架构的核心思路，是用 边缘计算（把代码直接跑在离用户最近的全球节点上，而不是守着一台固定机器）加 静态托管，替代传统的“买一台云服务器自己管”。它之所以在全栈和独立开发圈火起来，是因为过去做个带登录或表单的小工具，至少得租服务器、配域名、管数据库；现在把展示页丢到 GitHub Pages，接口交给 Cloudflare Workers，结构化数据存进 D1（Cloudflare 提供的轻量级关系型数据库，适合存用户、订单和配置），图片或附件放进 R2（按量存储大文件的对象存储，且查读流量免收常见跨境费），三者拼成一条几乎零底租的流水线。</p>
